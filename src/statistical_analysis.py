@@ -8,11 +8,6 @@ from pathlib import Path
 ALPHA = 0.05
 MIN_GROUP_SIZE = 10
 
-
-# ==================================================
-# 1. DESCRIPTIVE STATISTICS
-# ==================================================
-
 def descriptive_statistics(df):
 
     price_columns = [
@@ -49,9 +44,6 @@ def descriptive_statistics(df):
     return result.round(4)
 
 
-# ==================================================
-# 2. SELECT COMPARABLE COMMODITY GROUP
-# ==================================================
 
 def select_comparable_group(df):
 
@@ -112,10 +104,6 @@ def select_comparable_group(df):
     }, filtered
 
 
-# ==================================================
-# 3. CONFIDENCE INTERVAL
-# ==================================================
-
 def confidence_interval(
     values,
     confidence=0.95
@@ -166,9 +154,6 @@ def confidence_interval(
     }
 
 
-# ==================================================
-# 4. STATE-WISE CONFIDENCE INTERVALS
-# ==================================================
 
 def state_confidence_intervals(df):
 
@@ -201,9 +186,6 @@ def state_confidence_intervals(df):
     return result
 
 
-# ==================================================
-# 5. CORRELATION ANALYSIS
-# ==================================================
 
 def correlation_tests(df):
 
@@ -252,10 +234,6 @@ def correlation_tests(df):
     return pd.DataFrame(results)
 
 
-# ==================================================
-# 6. PREPARE STATE GROUPS
-# ==================================================
-
 def get_state_groups(df):
 
     groups = {}
@@ -275,9 +253,6 @@ def get_state_groups(df):
     return groups
 
 
-# ==================================================
-# 7. NORMALITY TEST
-# ==================================================
 
 def normality_tests(groups):
 
@@ -329,10 +304,6 @@ def normality_tests(groups):
     return pd.DataFrame(results)
 
 
-# ==================================================
-# 8. LEVENE'S TEST
-# ==================================================
-
 def variance_test(groups):
 
     if len(groups) < 2:
@@ -364,10 +335,6 @@ def variance_test(groups):
     }
 
 
-# ==================================================
-# 9. EFFECT SIZE - COHEN'S D
-# ==================================================
-
 def cohens_d(group1, group2):
 
     n1 = len(group1)
@@ -398,10 +365,6 @@ def cohens_d(group1, group2):
 
     return float(effect_size)
 
-
-# ==================================================
-# 10. WELCH'S T-TEST
-# ==================================================
 
 def welch_t_test(groups):
 
@@ -457,11 +420,6 @@ def welch_t_test(groups):
         "conclusion": conclusion
     }
 
-
-# ==================================================
-# 11. ANOVA
-# ==================================================
-
 def anova_test(groups):
 
     if len(groups) < 3:
@@ -485,7 +443,6 @@ def anova_test(groups):
             else "Equal group means not rejected"
         )
 
-    # Eta squared effect size
 
     all_values = np.concatenate(samples)
 
@@ -520,9 +477,6 @@ def anova_test(groups):
     }
 
 
-# ==================================================
-# 12. KRUSKAL-WALLIS TEST
-# ==================================================
 
 def kruskal_wallis_test(groups):
 
@@ -561,11 +515,6 @@ def kruskal_wallis_test(groups):
             else "Group differences not established"
         )
     }
-
-
-# ==================================================
-# 13. COMPLETE STATISTICAL ANALYSIS
-# ==================================================
 
 def run_statistical_analysis(df):
 

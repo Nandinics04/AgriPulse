@@ -1,0 +1,12 @@
+Selected model: Linear Regression
+Mean Absolute Error: 1047.98
+Root Mean Squared Error: 1915.07
+R2 Score: 0.8759
+Mean Absolute Percentage Error: 42.03%
+MAE improvement over baseline: 58.76%
+Median absolute prediction error: 667.05
+Models implemented using NumPy without Scikit-learn.
+Training and evaluation markets are mutually exclusive.
+Price-related input features are excluded to prevent target leakage.
+Model selection and evaluation use the same holdout set.
+The model performs cross-sectional price estimation, not future price forecasting.

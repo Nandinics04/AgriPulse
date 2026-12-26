@@ -10,9 +10,6 @@ import seaborn as sns
 from pathlib import Path
 
 
-# ==================================================
-# 1. DATASET OVERVIEW
-# ==================================================
 
 def dataset_overview(df):
 
@@ -38,9 +35,6 @@ def dataset_overview(df):
     return overview
 
 
-# ==================================================
-# 2. COMMODITY-WISE ANALYSIS
-# ==================================================
 
 def commodity_analysis(df):
 
@@ -80,10 +74,6 @@ def commodity_analysis(df):
     )
 
 
-# ==================================================
-# 3. STATE-WISE ANALYSIS
-# ==================================================
-
 def state_analysis(df, commodity, variety=None, grade=None):
 
     filtered_df = filter_commodity(
@@ -112,11 +102,6 @@ def state_analysis(df, commodity, variety=None, grade=None):
         "average_price",
         ascending=False
     )
-
-
-# ==================================================
-# 4. MARKET-WISE ANALYSIS
-# ==================================================
 
 def market_analysis(df, commodity, variety=None, grade=None):
 
@@ -148,10 +133,6 @@ def market_analysis(df, commodity, variety=None, grade=None):
     )
 
 
-# ==================================================
-# 5. COMMODITY FILTER
-# ==================================================
-
 def filter_commodity(
     df, commodity, variety=None, grade=None
 ):
@@ -174,10 +155,6 @@ def filter_commodity(
 
     return filtered_df
 
-
-# ==================================================
-# 6. PRICE SPREAD ANALYSIS
-# ==================================================
 
 def price_spread_analysis(df):
 
@@ -206,10 +183,6 @@ def price_spread_analysis(df):
     )
 
 
-# ==================================================
-# 7. CORRELATION ANALYSIS
-# ==================================================
-
 def correlation_analysis(df):
 
     numeric_columns = [
@@ -227,9 +200,6 @@ def correlation_analysis(df):
     return correlation_matrix.round(3)
 
 
-# ==================================================
-# 8. OUTLIER DETECTION USING IQR
-# ==================================================
 
 def detect_outliers(df):
 
@@ -294,10 +264,6 @@ def detect_outliers(df):
     return result, outliers
 
 
-# ==================================================
-# 9. STATE-COMMODITY PIVOT TABLE
-# ==================================================
-
 def create_pivot_table(df):
 
     pivot = pd.pivot_table(
@@ -316,10 +282,6 @@ def create_pivot_table(df):
 
     return pivot.round(2)
 
-
-# ==================================================
-# 10. AUTOMATED INSIGHTS
-# ==================================================
 
 def generate_insights(
     df, commodity, variety=None, grade=None
@@ -413,9 +375,7 @@ def generate_insights(
     return insights
 
 
-# ==================================================
-# 11. VISUALISATIONS
-# ==================================================
+
 
 def generate_visualizations(
     df,
@@ -443,9 +403,6 @@ def generate_visualizations(
         print("No data for selected commodity.")
         return
 
-    # ----------------------------------------------
-    # Chart 1: Top 10 most reported commodities
-    # ----------------------------------------------
 
     top_commodities = (
         df["commodity"]
@@ -805,10 +762,6 @@ def main():
     )
 
 
-    # ----------------------------------------------
-    # State analysis
-    # ----------------------------------------------
-
     state_stats = state_analysis(
         df, commodity, variety, grade
     )
@@ -820,11 +773,6 @@ def main():
         output_dir / "state_analysis.csv",
         index=False
     )
-
-
-    # ----------------------------------------------
-    # Market analysis
-    # ----------------------------------------------
 
     market_stats = market_analysis(
         df, commodity, variety, grade
@@ -839,10 +787,6 @@ def main():
     )
 
 
-    # ----------------------------------------------
-    # Price spread analysis
-    # ----------------------------------------------
-
     spread_stats = price_spread_analysis(df)
 
     spread_stats.to_csv(
@@ -850,10 +794,6 @@ def main():
         index=False
     )
 
-
-    # ----------------------------------------------
-    # Correlation analysis
-    # ----------------------------------------------
 
     selected_df = filter_commodity(
         df, commodity, variety, grade
@@ -870,10 +810,6 @@ def main():
         output_dir / "correlation_matrix.csv"
     )
 
-
-    # ----------------------------------------------
-    # Outlier detection
-    # ----------------------------------------------
 
     flagged_df, outliers = detect_outliers(df)
 
@@ -930,10 +866,6 @@ def main():
             )
         )
 
-
-    # ----------------------------------------------
-    # Generate charts
-    # ----------------------------------------------
 
     generate_visualizations(
         df,
