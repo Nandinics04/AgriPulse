@@ -5,6 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 from pathlib import Path
+from io import BytesIO
 
 from src.data_cleaning import clean_data
 
@@ -28,6 +29,18 @@ from src.predictive_model import (
     predict_price
 )
 
+from src.ui import (
+    initialize_theme,
+    apply_styles,
+    render_brand,
+    render_theme_toggle,
+    render_navigation,
+    render_section_label,
+    render_page_header,
+    render_chart,
+    get_theme
+)
+
 
 ROOT = Path(__file__).resolve().parent
 
@@ -37,7 +50,18 @@ REPORTS_PATH = ROOT / "reports"
 
 MODEL_PATH = ROOT / "models/best_model.json"
 
-COLORS = px.colors.qualitative.Safe
+PRIMARY = "#10B981"
+
+SECONDARY = "#38BDF8"
+
+COLORS = [
+    "#10B981",
+    "#38BDF8",
+    "#818CF8",
+    "#F59E0B",
+    "#F472B6",
+    "#14B8A6"
+]
 
 
 st.set_page_config(
@@ -47,37 +71,9 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+initialize_theme()
 
-st.markdown("""
-<style>
-.block-container {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-}
-
-[data-testid="stMetric"] {
-    border: 1px solid #DCE5DF;
-    border-radius: 10px;
-    padding: 16px;
-}
-
-[data-testid="stMetricValue"] {
-    font-size: 28px;
-}
-
-[data-testid="stSidebar"] {
-    border-right: 1px solid #DCE5DF;
-}
-
-.stButton > button {
-    border-radius: 8px;
-}
-
-h1, h2, h3 {
-    letter-spacing: -0.5px;
-}
-</style>
-""", unsafe_allow_html=True)
+apply_styles()
 
 
 @st.cache_data
@@ -90,8 +86,6 @@ def load_dataset(path, modified_time):
 
 @st.cache_data
 def process_uploaded_data(file_bytes, filename):
-    from io import BytesIO
-
     if filename.lower().endswith(".csv"):
         raw_df = pd.read_csv(BytesIO(file_bytes))
     else:
@@ -123,28 +117,46 @@ def format_price(value):
     return f"₹{value:,.2f}"
 
 
-def render_chart(fig):
-    fig.update_layout(
-        template="plotly_white",
-        margin=dict(l=20, r=20, t=50, b=20),
-        font=dict(size=12),
-        colorway=COLORS,
-        legend_title_text=""
-    )
-
-    st.plotly_chart(
-        fig,
-        use_container_width=True
-    )
-
-
-def download_csv(df, filename, label):
+def download_csv(df, filename, label, key=None):
     st.download_button(
         label=label,
         data=df.to_csv(index=False).encode("utf-8"),
         file_name=filename,
-        mime="text/csv"
+        mime="text/csv",
+        key=key,
+        use_container_width=True
     )
+
+
+def render_table(df, height=350):
+    st.dataframe(
+        df,
+        use_container_width=True,
+        hide_index=True,
+        height=height
+    )
+
+
+def render_metrics(metrics, columns=4):
+    for start in range(0, len(metrics), columns):
+        row = st.columns(columns, gap="medium")
+
+        for column, metric in zip(
+            row,
+            metrics[start:start + columns]
+        ):
+            column.metric(
+                label=metric[0],
+                value=metric[1]
+            )
+
+
+def render_insights(insights):
+    with st.container(border=True):
+        st.subheader("Key Analytical Insights")
+
+        for insight in insights:
+            st.markdown(f"• {insight}")
 
 
 def filter_dataframe(df, column, label):
@@ -152,10 +164,20 @@ def filter_dataframe(df, column, label):
         df[column].dropna().unique().tolist()
     )
 
+    key = f"global_{column}"
+
+    if key in st.session_state:
+        st.session_state[key] = [
+            value
+            for value in st.session_state[key]
+            if value in options
+        ]
+
     selected = st.sidebar.multiselect(
         label,
         options,
-        key=f"global_{column}"
+        key=key,
+        placeholder=f"All {label.lower()}s"
     )
 
     if selected:
@@ -164,44 +186,70 @@ def filter_dataframe(df, column, label):
     return df
 
 
-def select_comparable_commodity(df, key):
-    commodities = sorted(
-        df["commodity"].unique()
+def reset_filters():
+    for column in [
+        "state",
+        "district",
+        "market",
+        "commodity",
+        "variety",
+        "grade"
+    ]:
+        st.session_state[
+            f"global_{column}"
+        ] = []
+
+
+def safe_selectbox(label, options, key):
+    options = list(options)
+
+    if not options:
+        return None
+
+    if (
+        key in st.session_state
+        and st.session_state[key] not in options
+    ):
+        del st.session_state[key]
+
+    return st.selectbox(
+        label,
+        options,
+        key=key
     )
 
-    commodity = st.selectbox(
-        "Commodity",
-        commodities,
-        key=f"{key}_commodity"
-    )
+
+def select_comparable_commodity(df, key):
+    left, middle, right = st.columns(3)
+
+    with left:
+        commodity = safe_selectbox(
+            "Commodity",
+            sorted(df["commodity"].unique()),
+            f"{key}_commodity"
+        )
 
     filtered = df[
         df["commodity"] == commodity
     ]
 
-    varieties = sorted(
-        filtered["variety"].unique()
-    )
-
-    variety = st.selectbox(
-        "Variety",
-        varieties,
-        key=f"{key}_variety"
-    )
+    with middle:
+        variety = safe_selectbox(
+            "Variety",
+            sorted(filtered["variety"].unique()),
+            f"{key}_variety"
+        )
 
     filtered = filtered[
         filtered["variety"] == variety
     ]
 
-    grades = sorted(
-        filtered["grade"].unique()
-    )
-
-    grade = st.selectbox(
-        "Grade",
-        grades,
-        key=f"{key}_grade"
-    )
+    with right:
+        grade = safe_selectbox(
+            "Grade",
+            sorted(filtered["grade"].unique()),
+            f"{key}_grade"
+        )
 
     filtered = filtered[
         filtered["grade"] == grade
@@ -210,62 +258,101 @@ def select_comparable_commodity(df, key):
     return commodity, variety, grade, filtered
 
 
-def render_overview(df):
-    st.title("Executive Overview")
+def create_horizontal_bar(
+    df,
+    x,
+    y,
+    title,
+    color=PRIMARY,
+    show_values=True
+):
+    chart_df = df.sort_values(x)
 
-    st.caption(
-        "Agricultural commodity prices and market coverage"
+    fig = px.bar(
+        chart_df,
+        x=x,
+        y=y,
+        orientation="h",
+        title=title,
+        color_discrete_sequence=[color],
+        text=x if show_values else None
+    )
+
+    fig.update_traces(
+        marker_line_width=0,
+        textposition="outside",
+        cliponaxis=False
+    )
+
+    maximum = chart_df[x].max()
+
+    if pd.notna(maximum) and maximum > 0:
+        fig.update_xaxes(
+            range=[0, maximum * 1.22]
+        )
+
+    fig.update_xaxes(
+        title=None,
+        showgrid=True
+    )
+
+    fig.update_yaxes(
+        title=None,
+        showgrid=False
+    )
+
+    return fig
+
+
+def render_overview(df):
+    render_page_header(
+        "Executive Overview",
+        "Monitor agricultural commodity prices "
+        "and market coverage across India."
     )
 
     overview = dataset_overview(df)
 
-    c1, c2, c3, c4 = st.columns(4)
+    metrics = [
+        (
+            "Total Records",
+            format_number(overview["total_records"])
+        ),
+        (
+            "States",
+            format_number(overview["total_states"])
+        ),
+        (
+            "Markets",
+            format_number(overview["total_markets"])
+        ),
+        (
+            "Commodities",
+            format_number(overview["total_commodities"])
+        ),
+        (
+            "Districts",
+            format_number(overview["total_districts"])
+        ),
+        (
+            "Varieties",
+            format_number(overview["total_varieties"])
+        ),
+        (
+            "Grades",
+            format_number(overview["total_grades"])
+        ),
+        (
+            "Reporting Dates",
+            format_number(overview["total_dates"])
+        )
+    ]
 
-    c1.metric(
-        "Total Records",
-        format_number(overview["total_records"])
-    )
+    render_metrics(metrics)
 
-    c2.metric(
-        "States",
-        format_number(overview["total_states"])
-    )
+    st.subheader("Market Coverage")
 
-    c3.metric(
-        "Markets",
-        format_number(overview["total_markets"])
-    )
-
-    c4.metric(
-        "Commodities",
-        format_number(overview["total_commodities"])
-    )
-
-    c1, c2, c3, c4 = st.columns(4)
-
-    c1.metric(
-        "Districts",
-        format_number(overview["total_districts"])
-    )
-
-    c2.metric(
-        "Varieties",
-        format_number(overview["total_varieties"])
-    )
-
-    c3.metric(
-        "Grades",
-        format_number(overview["total_grades"])
-    )
-
-    c4.metric(
-        "Reporting Dates",
-        overview["total_dates"]
-    )
-
-    st.divider()
-
-    left, right = st.columns(2)
+    left, right = st.columns(2, gap="medium")
 
     with left:
         counts = (
@@ -276,16 +363,18 @@ def render_overview(df):
             .reset_index(name="records")
         )
 
-        fig = px.bar(
-            counts.sort_values("records"),
-            x="records",
-            y="commodity",
-            orientation="h",
-            title="Top 10 Reported Commodities",
-            color_discrete_sequence=["#16805D"]
+        fig = create_horizontal_bar(
+            counts,
+            "records",
+            "commodity",
+            "Top 10 Reported Commodities"
         )
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=350,
+            key="overview_commodities"
+        )
 
     with right:
         state_counts = (
@@ -296,28 +385,44 @@ def render_overview(df):
             .reset_index(name="records")
         )
 
-        fig = px.bar(
+        fig = create_horizontal_bar(
             state_counts,
-            x="state",
-            y="records",
-            title="State-wise Reporting Coverage",
-            color_discrete_sequence=["#2563EB"]
+            "records",
+            "state",
+            "State-wise Reporting Coverage",
+            color=SECONDARY
         )
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=350,
+            key="overview_states"
+        )
 
-    left, right = st.columns(2)
+    st.subheader("Price & Quality Distribution")
+
+    left, right = st.columns(2, gap="medium")
 
     with left:
         fig = px.histogram(
             df,
             x="modal_price",
-            nbins=50,
-            title="Overall Modal Price Distribution",
-            color_discrete_sequence=["#16805D"]
+            nbins=45,
+            title="Modal Price Distribution",
+            color_discrete_sequence=[PRIMARY]
         )
 
-        render_chart(fig)
+        fig.update_layout(bargap=0.08)
+
+        fig.update_xaxes(title="Modal Price")
+
+        fig.update_yaxes(title="Observations")
+
+        render_chart(
+            fig,
+            height=340,
+            key="overview_price_distribution"
+        )
 
     with right:
         grade_counts = (
@@ -331,37 +436,65 @@ def render_overview(df):
             grade_counts,
             names="grade",
             values="records",
-            hole=0.5,
-            title="Grade Distribution"
+            hole=0.72,
+            title="Grade Distribution",
+            color_discrete_sequence=COLORS
         )
 
-        render_chart(fig)
+        fig.update_traces(
+            textinfo="percent",
+            textposition="inside",
+            marker=dict(
+                line=dict(
+                    color=get_theme()["surface"],
+                    width=2
+                )
+            )
+        )
+
+        fig.add_annotation(
+            text=f"<b>{len(df):,}</b><br>Records",
+            x=0.5,
+            y=0.5,
+            font=dict(
+                size=15,
+                color=get_theme()["text"]
+            ),
+            showarrow=False
+        )
+
+        render_chart(
+            fig,
+            height=340,
+            key="overview_grades"
+        )
 
     st.caption(
-        "Record counts represent reporting coverage, "
+        "Record counts indicate reporting coverage, "
         "not sales volume or consumer demand."
     )
 
-    st.subheader("Market Records")
+    left, right = st.columns([4, 1])
 
-    st.dataframe(
-        df,
-        use_container_width=True,
-        hide_index=True
-    )
+    with left:
+        st.subheader("Market Records")
 
-    download_csv(
-        df,
-        "filtered_market_records.csv",
-        "Download Filtered Records"
-    )
+    with right:
+        download_csv(
+            df,
+            "agripulse_market_records.csv",
+            "↓ Export CSV",
+            "overview_export"
+        )
+
+    render_table(df, height=400)
 
 
 def render_commodity_analytics(df):
-    st.title("Commodity Analytics")
-
-    st.caption(
-        "Explore comparable commodity prices and price dispersion"
+    render_page_header(
+        "Commodity Analytics",
+        "Explore commodity prices, price distributions "
+        "and market-level anomalies."
     )
 
     commodity, variety, grade, selected = (
@@ -371,46 +504,50 @@ def render_commodity_analytics(df):
         )
     )
 
-    c1, c2, c3, c4 = st.columns(4)
+    if selected.empty:
+        st.warning("No comparable records found.")
+        return
 
-    c1.metric(
-        "Average Modal Price",
-        format_price(selected["modal_price"].mean())
-    )
+    metrics = [
+        (
+            "Average Modal Price",
+            format_price(selected["modal_price"].mean())
+        ),
+        (
+            "Median Modal Price",
+            format_price(selected["modal_price"].median())
+        ),
+        (
+            "Lowest Reported Price",
+            format_price(selected["min_price"].min())
+        ),
+        (
+            "Highest Reported Price",
+            format_price(selected["max_price"].max())
+        ),
+        (
+            "Average Price Spread",
+            format_price(selected["price_spread"].mean())
+        ),
+        (
+            "Average Spread %",
+            f"{selected['price_spread_pct'].mean():.2f}%"
+        ),
+        (
+            "Total Observations",
+            format_number(len(selected))
+        ),
+        (
+            "Reporting States",
+            selected["state"].nunique()
+        )
+    ]
 
-    c2.metric(
-        "Median Modal Price",
-        format_price(selected["modal_price"].median())
-    )
+    render_metrics(metrics)
 
-    c3.metric(
-        "Lowest Reported Price",
-        format_price(selected["min_price"].min())
-    )
+    st.subheader("Price Distribution")
 
-    c4.metric(
-        "Highest Reported Price",
-        format_price(selected["max_price"].max())
-    )
-
-    c1, c2, c3 = st.columns(3)
-
-    c1.metric(
-        "Average Price Spread",
-        format_price(selected["price_spread"].mean())
-    )
-
-    c2.metric(
-        "Average Spread %",
-        f"{selected['price_spread_pct'].mean():.2f}%"
-    )
-
-    c3.metric(
-        "Total Observations",
-        len(selected)
-    )
-
-    left, right = st.columns(2)
+    left, right = st.columns(2, gap="medium")
 
     with left:
         fig = px.histogram(
@@ -418,10 +555,16 @@ def render_commodity_analytics(df):
             x="modal_price",
             nbins=25,
             title=f"{commodity} Price Distribution",
-            color_discrete_sequence=["#16805D"]
+            color_discrete_sequence=[PRIMARY]
         )
 
-        render_chart(fig)
+        fig.update_layout(bargap=0.08)
+
+        render_chart(
+            fig,
+            height=350,
+            key="commodity_histogram"
+        )
 
     with right:
         fig = px.box(
@@ -429,12 +572,19 @@ def render_commodity_analytics(df):
             x="state",
             y="modal_price",
             color="state",
-            title="Price Distribution Across States"
+            title="Price Distribution Across States",
+            color_discrete_sequence=COLORS
         )
 
         fig.update_layout(showlegend=False)
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=350,
+            key="commodity_boxplot"
+        )
+
+    st.subheader("Price Relationships")
 
     fig = px.scatter(
         selected,
@@ -442,49 +592,43 @@ def render_commodity_analytics(df):
         y="max_price",
         color="state",
         size="modal_price",
-        hover_data=["market", "district"],
-        title="Minimum vs Maximum Price"
+        hover_data=[
+            "market",
+            "district",
+            "variety",
+            "grade"
+        ],
+        title="Minimum vs Maximum Price",
+        color_discrete_sequence=COLORS
     )
 
-    render_chart(fig)
-
-    st.subheader("Commodity Summary")
-
-    summary = commodity_analysis(df)
-
-    st.dataframe(
-        summary,
-        use_container_width=True,
-        hide_index=True
-    )
-
-    download_csv(
-        summary,
-        "commodity_analysis.csv",
-        "Download Commodity Analysis"
+    render_chart(
+        fig,
+        height=400,
+        key="commodity_scatter"
     )
 
     st.subheader("Potential Price Anomalies")
 
     evaluated, outliers = get_outliers(selected)
 
-    c1, c2 = st.columns(2)
-
-    c1.metric(
-        "Evaluated Records",
-        int(evaluated["outlier_evaluated"].sum())
-    )
-
-    c2.metric(
-        "Potential Outliers",
-        len(outliers)
-    )
+    render_metrics([
+        (
+            "Evaluated Records",
+            int(evaluated["outlier_evaluated"].sum())
+        ),
+        (
+            "Potential Outliers",
+            len(outliers)
+        )
+    ], columns=2)
 
     if outliers.empty:
         st.info(
             "No potential outliers were flagged "
             "among eligible observations."
         )
+
     else:
         columns = [
             "state",
@@ -496,23 +640,42 @@ def render_commodity_analytics(df):
             "upper_bound"
         ]
 
-        st.dataframe(
+        render_table(
             outliers[columns],
-            use_container_width=True,
-            hide_index=True
+            height=300
+        )
+
+        download_csv(
+            outliers,
+            "commodity_outliers.csv",
+            "Download Outlier Records",
+            "commodity_outlier_export"
         )
 
     st.caption(
-        "IQR-based anomalies are flagged for investigation, "
-        "not automatically classified as incorrect prices."
+        "IQR-based anomalies are flagged for investigation "
+        "and are not automatically considered incorrect prices."
+    )
+
+    st.subheader("Commodity Summary")
+
+    summary = commodity_analysis(df)
+
+    render_table(summary)
+
+    download_csv(
+        summary,
+        "commodity_analysis.csv",
+        "Download Commodity Analysis",
+        "commodity_summary_export"
     )
 
 
 def render_regional_analysis(df):
-    st.title("Regional Market Analysis")
-
-    st.caption(
-        "Compare prices across states, districts and markets"
+    render_page_header(
+        "Regional Market Analysis",
+        "Compare commodity prices across states, "
+        "districts and agricultural markets."
     )
 
     commodity, variety, grade, selected = (
@@ -521,6 +684,10 @@ def render_regional_analysis(df):
             "regional"
         )
     )
+
+    if selected.empty:
+        st.warning("No comparable records found.")
+        return
 
     states = state_analysis(
         df,
@@ -543,52 +710,62 @@ def render_regional_analysis(df):
         value=5
     )
 
-    eligible_states = states[
-        states["total_records"] >= min_records
-    ]
+    eligible_states = (
+        states[
+            states["total_records"] >= min_records
+        ]
+        .sort_values(
+            "average_price",
+            ascending=False
+        )
+    )
 
     if not eligible_states.empty:
-        fig = px.bar(
-            eligible_states.sort_values("average_price"),
-            x="average_price",
-            y="state",
-            orientation="h",
-            color="average_price",
-            color_continuous_scale="Greens",
-            hover_data=[
-                "total_records",
-                "median_price"
-            ],
-            title=f"State-wise Average Price — {commodity}"
-        )
-
-        render_chart(fig)
-
         highest = eligible_states.iloc[0]
+
         lowest = eligible_states.iloc[-1]
 
-        c1, c2, c3 = st.columns(3)
-
-        c1.metric(
-            "Highest Average Price",
-            format_price(highest["average_price"]),
-            highest["state"],
-            delta_color="off"
-        )
-
-        c2.metric(
-            "Lowest Average Price",
-            format_price(lowest["average_price"]),
-            lowest["state"],
-            delta_color="off"
-        )
-
-        c3.metric(
-            "Regional Price Difference",
-            format_price(
-                highest["average_price"] -
-                lowest["average_price"]
+        render_metrics([
+            (
+                "Highest Average Price",
+                format_price(highest["average_price"])
+            ),
+            (
+                "Lowest Average Price",
+                format_price(lowest["average_price"])
+            ),
+            (
+                "Regional Price Difference",
+                format_price(
+                    highest["average_price"] -
+                    lowest["average_price"]
+                )
+            ),
+            (
+                "Eligible States",
+                len(eligible_states)
             )
+        ])
+
+        st.caption(
+            f"Highest: {highest['state']} | "
+            f"Lowest: {lowest['state']}"
+        )
+
+        fig = create_horizontal_bar(
+            eligible_states,
+            "average_price",
+            "state",
+            f"State-wise Average Price — {commodity}"
+        )
+
+        render_chart(
+            fig,
+            height=max(
+                350,
+                min(650, len(eligible_states) * 30 + 80)
+            ),
+            key="regional_state_prices"
         )
 
     else:
@@ -596,35 +773,37 @@ def render_regional_analysis(df):
             "No states meet the selected observation threshold."
         )
 
-    st.subheader("State-wise Price Summary")
+    st.subheader("Market Price Comparison")
 
-    st.dataframe(
-        states,
-        use_container_width=True,
-        hide_index=True
-    )
-
-    left, right = st.columns(2)
+    left, right = st.columns(2, gap="medium")
 
     with left:
-        top_markets = markets.head(10).copy()
+        top_markets = (
+            markets.sort_values(
+                "average_price",
+                ascending=False
+            )
+            .head(10)
+            .copy()
+        )
 
         top_markets["market_label"] = (
             top_markets["market"] + ", " +
-            top_markets["district"] + ", " +
             top_markets["state"]
         )
 
-        fig = px.bar(
-            top_markets.sort_values("average_price"),
-            x="average_price",
-            y="market_label",
-            orientation="h",
-            title="Top 10 Highest-priced Markets",
-            color_discrete_sequence=["#16805D"]
+        fig = create_horizontal_bar(
+            top_markets,
+            "average_price",
+            "market_label",
+            "Top 10 Highest-priced Markets"
         )
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=380,
+            key="regional_highest_markets"
+        )
 
     with right:
         bottom_markets = (
@@ -635,59 +814,68 @@ def render_regional_analysis(df):
 
         bottom_markets["market_label"] = (
             bottom_markets["market"] + ", " +
-            bottom_markets["district"] + ", " +
             bottom_markets["state"]
         )
 
-        fig = px.bar(
+        fig = create_horizontal_bar(
             bottom_markets,
-            x="average_price",
-            y="market_label",
-            orientation="h",
-            title="Top 10 Lowest-priced Markets",
-            color_discrete_sequence=["#2563EB"]
+            "average_price",
+            "market_label",
+            "Top 10 Lowest-priced Markets",
+            color=SECONDARY
         )
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=380,
+            key="regional_lowest_markets"
+        )
 
-    st.subheader("Market Comparison")
-
-    st.dataframe(
-        markets,
-        use_container_width=True,
-        hide_index=True
+    render_insights(
+        generate_insights(
+            df,
+            commodity,
+            variety,
+            grade
+        )
     )
 
-    download_csv(
-        markets,
-        "regional_market_analysis.csv",
-        "Download Market Analysis"
-    )
+    state_tab, market_tab = st.tabs([
+        "State-wise Summary",
+        "Market-wise Summary"
+    ])
 
-    st.subheader("Analytical Insights")
+    with state_tab:
+        render_table(states)
 
-    insights = generate_insights(
-        df,
-        commodity,
-        variety,
-        grade
-    )
+        download_csv(
+            states,
+            "state_price_analysis.csv",
+            "Download State Analysis",
+            "regional_state_export"
+        )
 
-    for insight in insights:
-        st.write(f"• {insight}")
+    with market_tab:
+        render_table(markets)
+
+        download_csv(
+            markets,
+            "market_price_analysis.csv",
+            "Download Market Analysis",
+            "regional_market_export"
+        )
 
     st.caption(
-        "Prices are unweighted averages of reported observations, "
-        "not transaction-volume-weighted prices."
+        "Prices are unweighted averages of reported "
+        "observations, not transaction-volume-weighted prices."
     )
 
 
 def render_statistical_analysis(df):
-    st.title("Statistical Analysis")
-
-    st.caption(
-        "Descriptive statistics, confidence intervals "
-        "and hypothesis testing"
+    render_page_header(
+        "Statistical Analysis",
+        "Investigate market patterns using descriptive "
+        "statistics, correlation and hypothesis testing."
     )
 
     with st.spinner("Computing statistical results..."):
@@ -700,28 +888,30 @@ def render_statistical_analysis(df):
     selection = results["selection"]
 
     st.info(
-        f"Selected comparable group: "
+        f"Comparable group: "
         f"{selection['commodity']} | "
         f"{selection['variety']} | "
         f"{selection['grade']}"
     )
 
-    c1, c2, c3 = st.columns(3)
-
-    c1.metric(
-        "Selected Records",
-        results["selected_records"]
-    )
-
-    c2.metric(
-        "Eligible States",
-        len(results["eligible_states"])
-    )
-
-    c3.metric(
-        "Significance Level",
-        "0.05"
-    )
+    render_metrics([
+        (
+            "Selected Records",
+            format_number(results["selected_records"])
+        ),
+        (
+            "Eligible States",
+            len(results["eligible_states"])
+        ),
+        (
+            "Significance Level",
+            "0.05"
+        ),
+        (
+            "Confidence Level",
+            "95%"
+        )
+    ])
 
     tabs = st.tabs([
         "Descriptive Statistics",
@@ -731,6 +921,8 @@ def render_statistical_analysis(df):
     ])
 
     with tabs[0]:
+        st.subheader("Descriptive Statistics")
+
         descriptive = results[
             "descriptive_statistics"
         ]
@@ -740,13 +932,27 @@ def render_statistical_analysis(df):
             use_container_width=True
         )
 
-    with tabs[1]:
-        st.subheader("Correlation Matrix")
+        download_csv(
+            descriptive.reset_index(),
+            "descriptive_statistics.csv",
+            "Download Descriptive Statistics",
+            "statistics_descriptive_export"
+        )
 
+    with tabs[1]:
         selected_df = df[
-            (df["commodity"] == selection["commodity"]) &
-            (df["variety"] == selection["variety"]) &
-            (df["grade"] == selection["grade"])
+            (
+                df["commodity"] ==
+                selection["commodity"]
+            ) &
+            (
+                df["variety"] ==
+                selection["variety"]
+            ) &
+            (
+                df["grade"] ==
+                selection["grade"]
+            )
         ]
 
         correlation = correlation_analysis(
@@ -755,19 +961,27 @@ def render_statistical_analysis(df):
 
         fig = px.imshow(
             correlation,
-            text_auto=True,
+            text_auto=".2f",
             color_continuous_scale="RdBu_r",
             zmin=-1,
             zmax=1,
-            title="Price Feature Correlations"
+            title="Price Feature Correlation Matrix",
+            aspect="auto"
         )
 
-        render_chart(fig)
+        render_chart(
+            fig,
+            height=450,
+            key="statistics_correlation"
+        )
 
-        st.dataframe(
+        st.subheader(
+            "Pearson & Spearman Correlation Tests"
+        )
+
+        render_table(
             results["correlation_tests"],
-            use_container_width=True,
-            hide_index=True
+            height=250
         )
 
         st.caption(
@@ -784,6 +998,7 @@ def render_statistical_analysis(df):
             st.warning(
                 "Insufficient eligible market observations."
             )
+
         else:
             intervals = intervals.copy()
 
@@ -805,14 +1020,17 @@ def render_statistical_analysis(df):
                     y=intervals["mean"],
                     mode="markers",
                     marker=dict(
-                        size=10,
-                        color="#16805D"
+                        size=11,
+                        color=PRIMARY
                     ),
                     error_y=dict(
                         type="data",
                         symmetric=False,
                         array=intervals["upper_error"],
-                        arrayminus=intervals["lower_error"]
+                        arrayminus=intervals["lower_error"],
+                        color=SECONDARY,
+                        thickness=2,
+                        width=5
                     )
                 )
             )
@@ -823,41 +1041,57 @@ def render_statistical_analysis(df):
                 yaxis_title="Mean Modal Price"
             )
 
-            render_chart(fig)
+            render_chart(
+                fig,
+                height=400,
+                key="statistics_confidence_intervals"
+            )
 
-            st.dataframe(
+            render_table(intervals)
+
+            download_csv(
                 intervals,
-                use_container_width=True,
-                hide_index=True
+                "confidence_intervals.csv",
+                "Download Confidence Intervals",
+                "statistics_ci_export"
             )
 
     with tabs[3]:
         st.subheader("Normality Tests")
 
-        st.dataframe(
+        render_table(
             results["normality_tests"],
-            use_container_width=True,
-            hide_index=True
+            height=250
         )
 
         tests = [
-            ("variance_test", "Levene's Test"),
-            ("welch_t_test", "Welch's T-Test"),
-            ("anova_test", "One-Way ANOVA"),
-            ("kruskal_wallis_test", "Kruskal-Wallis")
+            (
+                "variance_test",
+                "Levene's Test"
+            ),
+            (
+                "welch_t_test",
+                "Welch's Independent T-Test"
+            ),
+            (
+                "anova_test",
+                "One-Way ANOVA"
+            ),
+            (
+                "kruskal_wallis_test",
+                "Kruskal-Wallis Test"
+            )
         ]
 
         for key, title in tests:
             result = results.get(key)
 
-            with st.expander(
-                title,
-                expanded=True
-            ):
+            with st.expander(title, expanded=True):
                 if result is None:
                     st.info(
                         "Insufficient comparable observations."
                     )
+
                     continue
 
                 p_value = result.get(
@@ -865,17 +1099,21 @@ def render_statistical_analysis(df):
                     np.nan
                 )
 
-                c1, c2 = st.columns(2)
-
-                c1.metric(
-                    "Test Statistic",
-                    f"{result.get('test_statistic', np.nan):.4g}"
+                statistic = result.get(
+                    "test_statistic",
+                    np.nan
                 )
 
-                c2.metric(
-                    "P-value",
-                    f"{p_value:.4g}"
-                )
+                render_metrics([
+                    (
+                        "Test Statistic",
+                        f"{statistic:.4g}"
+                    ),
+                    (
+                        "P-value",
+                        f"{p_value:.4g}"
+                    )
+                ], columns=2)
 
                 if not np.isfinite(p_value):
                     st.warning("Test inconclusive.")
@@ -902,24 +1140,23 @@ def render_statistical_analysis(df):
                     hide_index=True
                 )
 
-    st.subheader("Statistical Insights")
-
-    for insight in generate_statistical_insights(results):
-        st.write(f"• {insight}")
+    render_insights(
+        generate_statistical_insights(results)
+    )
 
     st.warning(
-        "These statistical tests are exploratory. "
+        "Statistical results are exploratory. "
         "The dataset may not represent a random sample "
-        "of all Indian markets. Multiple-testing correction "
-        "has not been applied."
+        "of all Indian markets. Multiple-testing "
+        "correction has not been applied."
     )
 
 
 def render_predictive_modelling(df):
-    st.title("Predictive Modelling")
-
-    st.caption(
-        "NumPy-based cross-sectional commodity price estimation"
+    render_page_header(
+        "Predictive Modelling",
+        "Estimate commodity prices using NumPy-based "
+        "Linear Regression and Ridge Regression."
     )
 
     if not MODEL_PATH.exists():
@@ -927,6 +1164,7 @@ def render_predictive_modelling(df):
             "No trained model found. Run "
             "python src/predictive_model.py first."
         )
+
         return
 
     artifact = get_model(
@@ -935,8 +1173,6 @@ def render_predictive_modelling(df):
     )
 
     model_name = artifact["model"]["model_type"]
-
-    st.info(f"Selected Model: {model_name}")
 
     comparison_path = (
         REPORTS_PATH /
@@ -953,6 +1189,8 @@ def render_predictive_modelling(df):
         "predictive_model/feature_importance.csv"
     )
 
+    st.info(f"Selected Model: {model_name}")
+
     if comparison_path.exists():
         comparison = pd.read_csv(comparison_path)
 
@@ -963,29 +1201,28 @@ def render_predictive_modelling(df):
         if not selected_model.empty:
             best = selected_model.iloc[0]
 
-            c1, c2, c3, c4 = st.columns(4)
+            render_metrics([
+                (
+                    "Mean Absolute Error",
+                    f"{best['MAE']:,.2f}"
+                ),
+                (
+                    "Root Mean Squared Error",
+                    f"{best['RMSE']:,.2f}"
+                ),
+                (
+                    "R² Score",
+                    f"{best['R2']:.4f}"
+                ),
+                (
+                    "MAPE",
+                    f"{best['MAPE']:.2f}%"
+                )
+            ])
 
-            c1.metric(
-                "MAE",
-                f"{best['MAE']:,.2f}"
-            )
+        st.subheader("Model Performance")
 
-            c2.metric(
-                "RMSE",
-                f"{best['RMSE']:,.2f}"
-            )
-
-            c3.metric(
-                "R² Score",
-                f"{best['R2']:.4f}"
-            )
-
-            c4.metric(
-                "MAPE",
-                f"{best['MAPE']:.2f}%"
-            )
-
-        left, right = st.columns(2)
+        left, right = st.columns(2, gap="medium")
 
         with left:
             fig = px.bar(
@@ -993,12 +1230,18 @@ def render_predictive_modelling(df):
                 x="model",
                 y="MAE",
                 color="model",
-                title="Model Comparison — MAE"
+                title="Model Comparison — MAE",
+                color_discrete_sequence=COLORS,
+                text_auto=".2f"
             )
 
             fig.update_layout(showlegend=False)
 
-            render_chart(fig)
+            render_chart(
+                fig,
+                height=330,
+                key="model_mae"
+            )
 
         with right:
             fig = px.bar(
@@ -1006,292 +1249,341 @@ def render_predictive_modelling(df):
                 x="model",
                 y="R2",
                 color="model",
-                title="Model Comparison — R²"
+                title="Model Comparison — R²",
+                color_discrete_sequence=COLORS,
+                text_auto=".3f"
             )
 
             fig.update_layout(showlegend=False)
 
-            render_chart(fig)
+            render_chart(
+                fig,
+                height=330,
+                key="model_r2"
+            )
 
-        st.dataframe(
-            comparison,
-            use_container_width=True,
-            hide_index=True
-        )
-
-    st.divider()
+        render_table(comparison, height=180)
 
     st.subheader("Interactive Price Estimator")
 
-    st.caption(
-        "Select geographical and commodity attributes "
-        "to estimate the modal price."
-    )
-
-    categories = artifact["categories"]
-
-    available = df.copy()
-
-    for column, values in categories.items():
-        available = available[
-            available[column].isin(values)
-        ]
-
-    if available.empty:
-        st.warning(
-            "No records match the trained model categories."
+    with st.container(border=True):
+        st.caption(
+            "Select geographical and commodity attributes "
+            "to estimate the modal price."
         )
-    else:
-        c1, c2 = st.columns(2)
 
-        with c1:
-            state = st.selectbox(
-                "State",
-                sorted(available["state"].unique()),
-                key="predict_state"
-            )
+        categories = artifact["categories"]
 
-            state_df = available[
-                available["state"] == state
+        available = df.copy()
+
+        for column, values in categories.items():
+            available = available[
+                available[column].isin(values)
             ]
 
-            district = st.selectbox(
-                "District",
-                sorted(state_df["district"].unique()),
-                key="predict_district"
+        if available.empty:
+            st.warning(
+                "No records match the trained model categories."
             )
+
+        else:
+            left, middle, right = st.columns(3)
+
+            with left:
+                state = safe_selectbox(
+                    "State",
+                    sorted(available["state"].unique()),
+                    "predict_state"
+                )
+
+                state_df = available[
+                    available["state"] == state
+                ]
+
+                district = safe_selectbox(
+                    "District",
+                    sorted(state_df["district"].unique()),
+                    "predict_district"
+                )
 
             district_df = state_df[
                 state_df["district"] == district
             ]
 
-            commodity = st.selectbox(
-                "Commodity",
-                sorted(district_df["commodity"].unique()),
-                key="predict_commodity"
-            )
+            with middle:
+                commodity = safe_selectbox(
+                    "Commodity",
+                    sorted(
+                        district_df["commodity"].unique()
+                    ),
+                    "predict_commodity"
+                )
 
-        commodity_df = district_df[
-            district_df["commodity"] == commodity
-        ]
+                commodity_df = district_df[
+                    district_df["commodity"] == commodity
+                ]
 
-        with c2:
-            variety = st.selectbox(
-                "Variety",
-                sorted(commodity_df["variety"].unique()),
-                key="predict_variety"
-            )
+                variety = safe_selectbox(
+                    "Variety",
+                    sorted(
+                        commodity_df["variety"].unique()
+                    ),
+                    "predict_variety"
+                )
 
             variety_df = commodity_df[
                 commodity_df["variety"] == variety
             ]
 
-            grade = st.selectbox(
-                "Grade",
-                sorted(variety_df["grade"].unique()),
-                key="predict_grade"
-            )
-
-        if st.button(
-            "Estimate Commodity Price",
-            type="primary",
-            use_container_width=True
-        ):
-            try:
-                prediction = predict_price(
-                    artifact,
-                    state,
-                    district,
-                    commodity,
-                    variety,
-                    grade
+            with right:
+                grade = safe_selectbox(
+                    "Grade",
+                    sorted(variety_df["grade"].unique()),
+                    "predict_grade"
                 )
 
-                st.metric(
-                    "Estimated Modal Price",
-                    format_price(prediction)
-                )
+            if st.button(
+                "Estimate Commodity Price",
+                type="primary",
+                use_container_width=True
+            ):
+                try:
+                    prediction = predict_price(
+                        artifact,
+                        state,
+                        district,
+                        commodity,
+                        variety,
+                        grade
+                    )
 
-                st.write(
-                    f"{commodity} — {variety}, {grade}"
-                )
+                    result_left, result_right = (
+                        st.columns([1, 2])
+                    )
 
-                st.write(
-                    f"{district}, {state}"
-                )
+                    with result_left:
+                        st.metric(
+                            "Estimated Modal Price",
+                            format_price(prediction)
+                        )
 
-            except ValueError as error:
-                st.error(str(error))
+                    with result_right:
+                        st.markdown(
+                            f"**{commodity} — {variety}**"
+                        )
 
-    st.divider()
+                        st.caption(
+                            f"{district}, {state} | "
+                            f"Grade: {grade}"
+                        )
+
+                except ValueError as error:
+                    st.error(str(error))
 
     if prediction_path.exists():
-        predictions = pd.read_csv(
-            prediction_path
-        )
+        predictions = pd.read_csv(prediction_path)
 
-        left, right = st.columns(2)
+        if not predictions.empty:
+            st.subheader("Prediction Diagnostics")
 
-        with left:
-            fig = px.scatter(
-                predictions,
-                x="actual_price",
-                y="predicted_price",
-                hover_data=["commodity", "state"],
-                title="Actual vs Predicted Prices",
-                opacity=0.6
-            )
+            left, right = st.columns(2, gap="medium")
 
-            minimum = min(
-                predictions["actual_price"].min(),
-                predictions["predicted_price"].min()
-            )
+            with left:
+                fig = px.scatter(
+                    predictions,
+                    x="actual_price",
+                    y="predicted_price",
+                    hover_data=[
+                        "commodity",
+                        "state"
+                    ],
+                    title="Actual vs Predicted Prices",
+                    opacity=0.6,
+                    color_discrete_sequence=[PRIMARY]
+                )
 
-            maximum = max(
-                predictions["actual_price"].max(),
-                predictions["predicted_price"].max()
-            )
+                minimum = min(
+                    predictions["actual_price"].min(),
+                    predictions["predicted_price"].min()
+                )
 
-            fig.add_trace(
-                go.Scatter(
-                    x=[minimum, maximum],
-                    y=[minimum, maximum],
-                    mode="lines",
-                    name="Perfect Prediction",
-                    line=dict(
-                        color="red",
-                        dash="dash"
+                maximum = max(
+                    predictions["actual_price"].max(),
+                    predictions["predicted_price"].max()
+                )
+
+                fig.add_trace(
+                    go.Scatter(
+                        x=[minimum, maximum],
+                        y=[minimum, maximum],
+                        mode="lines",
+                        name="Perfect Prediction",
+                        line=dict(
+                            color="#F87171",
+                            dash="dash"
+                        )
                     )
                 )
-            )
 
-            render_chart(fig)
+                render_chart(
+                    fig,
+                    height=360,
+                    key="model_actual_predicted"
+                )
 
-        with right:
-            fig = px.histogram(
+            with right:
+                fig = px.histogram(
+                    predictions,
+                    x="residual",
+                    nbins=40,
+                    title="Residual Distribution",
+                    color_discrete_sequence=[SECONDARY]
+                )
+
+                fig.add_vline(
+                    x=0,
+                    line_dash="dash",
+                    line_color="#F87171"
+                )
+
+                render_chart(
+                    fig,
+                    height=360,
+                    key="model_residuals"
+                )
+
+            st.subheader("Prediction Results")
+
+            render_table(predictions, height=350)
+
+            download_csv(
                 predictions,
-                x="residual",
-                nbins=40,
-                title="Residual Distribution",
-                color_discrete_sequence=["#16805D"]
+                "prediction_results.csv",
+                "Download Prediction Results",
+                "model_predictions_export"
             )
-
-            fig.add_vline(
-                x=0,
-                line_dash="dash",
-                line_color="red"
-            )
-
-            render_chart(fig)
-
-        st.subheader("Prediction Results")
-
-        st.dataframe(
-            predictions,
-            use_container_width=True,
-            hide_index=True
-        )
-
-        download_csv(
-            predictions,
-            "prediction_results.csv",
-            "Download Prediction Results"
-        )
 
     if importance_path.exists():
-        importance = pd.read_csv(
-            importance_path
-        )
+        importance = pd.read_csv(importance_path)
 
         if not importance.empty:
             st.subheader("Model Interpretability")
 
-            fig = px.bar(
-                importance.head(15).sort_values("importance"),
-                x="importance",
-                y="feature",
-                orientation="h",
-                title="Top 15 Absolute Model Coefficients",
-                color_discrete_sequence=["#16805D"]
+            fig = create_horizontal_bar(
+                importance.head(15),
+                "importance",
+                "feature",
+                "Top 15 Absolute Model Coefficients"
             )
 
-            render_chart(fig)
+            render_chart(
+                fig,
+                height=480,
+                key="model_feature_importance"
+            )
 
             st.caption(
                 "Coefficient magnitudes are interpretability "
                 "indicators, not causal feature importance."
             )
 
+    insights_path = (
+        REPORTS_PATH /
+        "predictive_model/model_insights.txt"
+    )
+
+    if insights_path.exists():
+        insights = insights_path.read_text(
+            encoding="utf-8"
+        ).splitlines()
+
+        render_insights(insights)
+
     st.warning(
-        "The model estimates prices from a single-day dataset. "
-        "It does not forecast future prices. "
-        "Displayed evaluation metrics are preliminary because "
-        "the holdout set was also used for model selection."
+        "This model performs cross-sectional price estimation, "
+        "not future price forecasting. Evaluation metrics "
+        "are preliminary because the same holdout set "
+        "was used for model selection."
     )
 
 
-def render_data_quality(df, quality_report, invalid_records):
-    st.title("Data Quality")
+def normalize_quality_report(quality_report):
+    if quality_report is None:
+        return {}
 
-    st.caption(
-        "Data completeness, validation and preprocessing"
+    if isinstance(quality_report, dict):
+        return quality_report
+
+    if quality_report.empty:
+        return {}
+
+    if "initial_records" in quality_report.columns:
+        return quality_report.iloc[0].to_dict()
+
+    if quality_report.shape[1] >= 2:
+        return dict(
+            zip(
+                quality_report.iloc[:, 0],
+                quality_report.iloc[:, 1]
+            )
+        )
+
+    return {}
+
+
+def render_data_quality(
+    df,
+    quality_report,
+    invalid_records
+):
+    render_page_header(
+        "Data Quality",
+        "Monitor data completeness, preprocessing, "
+        "validation and rejected records."
     )
 
-    if quality_report is not None:
-        if isinstance(quality_report, dict):
-            quality = quality_report
-        else:
-            quality = {}
+    quality = normalize_quality_report(
+        quality_report
+    )
 
-            if (
-                quality_report.shape[0] == 1
-            ):
-                quality = (
-                    quality_report.iloc[0].to_dict()
-                )
+    if quality:
+        render_metrics([
+            (
+                "Original Records",
+                quality.get("initial_records", "N/A")
+            ),
+            (
+                "Duplicates Removed",
+                quality.get("duplicates_removed", "N/A")
+            ),
+            (
+                "Invalid Prices Removed",
+                quality.get("invalid_prices_removed", "N/A")
+            ),
+            (
+                "Final Records",
+                quality.get("final_records", len(df))
+            )
+        ])
 
-            elif quality_report.shape[1] >= 2:
-                quality = dict(
-                    zip(
-                        quality_report.iloc[:, 0],
-                        quality_report.iloc[:, 1]
-                    )
-                )
-
-        c1, c2, c3, c4 = st.columns(4)
-
-        c1.metric(
-            "Original Records",
-            quality.get("initial_records", "N/A")
-        )
-
-        c2.metric(
-            "Duplicates Removed",
-            quality.get("duplicates_removed", "N/A")
-        )
-
-        c3.metric(
-            "Invalid Prices Removed",
-            quality.get("invalid_prices_removed", "N/A")
-        )
-
-        c4.metric(
-            "Final Records",
-            quality.get("final_records", "N/A")
-        )
-
-        st.subheader("Preprocessing Summary")
-
-        quality_df = pd.DataFrame(
-            list(quality.items()),
-            columns=["Metric", "Value"]
-        )
-
-        st.dataframe(
-            quality_df,
-            use_container_width=True,
-            hide_index=True
-        )
+        render_metrics([
+            (
+                "Missing Records Removed",
+                quality.get("missing_records_removed", "N/A")
+            ),
+            (
+                "Total Records Removed",
+                quality.get("total_records_removed", "N/A")
+            ),
+            (
+                "Data Retention",
+                f"{quality.get('data_retention_pct', 'N/A')}%"
+            ),
+            (
+                "Remaining Missing Values",
+                int(df.isnull().sum().sum())
+            )
+        ])
 
     missing = (
         df.isnull().sum()
@@ -1302,27 +1594,7 @@ def render_data_quality(df, quality_report, invalid_records):
     missing["missing_percentage"] = (
         missing["missing_values"] /
         len(df) * 100
-    )
-
-    st.subheader("Missing Value Analysis")
-
-    fig = px.bar(
-        missing,
-        x="column",
-        y="missing_values",
-        title="Missing Values by Column",
-        color_discrete_sequence=["#DC2626"]
-    )
-
-    render_chart(fig)
-
-    st.dataframe(
-        missing,
-        use_container_width=True,
-        hide_index=True
-    )
-
-    st.subheader("Dataset Validation")
+    ).round(2)
 
     validations = {
         "Remaining duplicate records":
@@ -1333,181 +1605,333 @@ def render_data_quality(df, quality_report, invalid_records):
 
         "Modal price below minimum":
             int(
-                (df["modal_price"] < df["min_price"]).sum()
+                (
+                    df["modal_price"] <
+                    df["min_price"]
+                ).sum()
             ),
 
         "Modal price above maximum":
             int(
-                (df["modal_price"] > df["max_price"]).sum()
-            )
+                (
+                    df["modal_price"] >
+                    df["max_price"]
+                ).sum()
+            ),
+
+        "Invalid arrival dates":
+            int(df["arrival_date"].isna().sum())
     }
 
     validation_df = pd.DataFrame(
         list(validations.items()),
-        columns=["Validation", "Failed Records"]
+        columns=[
+            "Validation",
+            "Failed Records"
+        ]
     )
 
-    st.dataframe(
-        validation_df,
-        use_container_width=True,
-        hide_index=True
-    )
+    st.subheader("Data Health")
+
+    left, right = st.columns(2, gap="medium")
+
+    with left:
+        fig = px.bar(
+            missing,
+            x="missing_values",
+            y="column",
+            orientation="h",
+            title="Missing Values by Column",
+            color_discrete_sequence=["#F59E0B"]
+        )
+
+        fig.update_xaxes(title=None)
+
+        fig.update_yaxes(title=None)
+
+        render_chart(
+            fig,
+            height=400,
+            key="quality_missing_values"
+        )
+
+    with right:
+        fig = px.bar(
+            validation_df,
+            x="Failed Records",
+            y="Validation",
+            orientation="h",
+            title="Dataset Validation Checks",
+            color_discrete_sequence=[PRIMARY]
+        )
+
+        fig.update_xaxes(title=None)
+
+        fig.update_yaxes(title=None)
+
+        render_chart(
+            fig,
+            height=400,
+            key="quality_validation"
+        )
 
     if sum(validations.values()) == 0:
         st.success(
             "All implemented data validation checks passed."
         )
+
     else:
         st.warning(
             "Some data validation checks failed."
         )
 
-    if (
-        invalid_records is not None and
-        not invalid_records.empty
-    ):
-        st.subheader("Rejected Price Records")
+    tabs = st.tabs([
+        "Preprocessing Summary",
+        "Missing Values",
+        "Validation Results",
+        "Rejected Records",
+        "Data Dictionary"
+    ])
 
-        st.dataframe(
-            invalid_records,
-            use_container_width=True,
-            hide_index=True
+    with tabs[0]:
+        if quality:
+            quality_df = pd.DataFrame(
+                list(quality.items()),
+                columns=["Metric", "Value"]
+            )
+
+            quality_df["Value"] = (
+                quality_df["Value"].astype(str)
+            )
+
+            render_table(quality_df)
+
+        else:
+            st.info(
+                "No preprocessing report available."
+            )
+
+    with tabs[1]:
+        render_table(missing)
+
+    with tabs[2]:
+        render_table(
+            validation_df,
+            height=230
         )
 
-        download_csv(
-            invalid_records,
-            "invalid_price_records.csv",
-            "Download Rejected Records"
+    with tabs[3]:
+        if (
+            invalid_records is not None
+            and not invalid_records.empty
+        ):
+            render_table(invalid_records)
+
+            download_csv(
+                invalid_records,
+                "invalid_price_records.csv",
+                "Download Rejected Records",
+                "quality_rejected_export"
+            )
+
+        else:
+            st.info(
+                "No rejected price records available."
+            )
+
+    with tabs[4]:
+        dictionary = pd.DataFrame([
+            ["state", "Geographical state"],
+            ["district", "District name"],
+            ["market", "Agricultural market"],
+            ["commodity", "Agricultural commodity"],
+            ["variety", "Commodity variety"],
+            ["grade", "Quality classification"],
+            ["arrival_date", "Reporting date"],
+            ["min_price", "Reported minimum price"],
+            ["max_price", "Reported maximum price"],
+            ["modal_price", "Reported modal price"],
+            ["price_spread", "Maximum minus minimum price"],
+            [
+                "price_spread_pct",
+                "Price spread divided by modal price × 100"
+            ],
+            [
+                "mid_price",
+                "Average of minimum and maximum prices"
+            ],
+            [
+                "modal_mid_difference",
+                "Modal price minus mid price"
+            ]
+        ], columns=[
+            "Column",
+            "Description"
+        ])
+
+        render_table(
+            dictionary,
+            height=500
         )
-
-    st.subheader("Data Dictionary")
-
-    dictionary = pd.DataFrame([
-        ["state", "Geographical state"],
-        ["district", "District name"],
-        ["market", "Agricultural market"],
-        ["commodity", "Agricultural commodity"],
-        ["variety", "Commodity variety"],
-        ["grade", "Quality classification"],
-        ["arrival_date", "Reporting date"],
-        ["min_price", "Reported minimum price"],
-        ["max_price", "Reported maximum price"],
-        ["modal_price", "Reported modal price"],
-        ["price_spread", "Maximum minus minimum price"],
-        ["price_spread_pct", "Price spread / modal price × 100"],
-        ["mid_price", "Average of minimum and maximum prices"],
-        ["modal_mid_difference", "Modal price minus mid price"]
-    ], columns=["Column", "Description"])
-
-    st.dataframe(
-        dictionary,
-        use_container_width=True,
-        hide_index=True
-    )
 
 
 def render_reports(df):
-    st.title("Reports & Downloads")
-
-    st.caption(
-        "Export analytical datasets and generated reports"
+    render_page_header(
+        "Reports & Downloads",
+        "Access generated analytical reports, "
+        "datasets and visualizations."
     )
 
-    st.subheader("Current Filtered Dataset")
+    sections = {
+        "Exploratory Data Analysis":
+            REPORTS_PATH / "eda",
 
-    download_csv(
-        df,
-        "AgriPulse_filtered_data.csv",
-        "Download Filtered CSV"
-    )
+        "Statistical Analysis":
+            REPORTS_PATH / "statistical_analysis",
+
+        "Predictive Modelling":
+            REPORTS_PATH / "predictive_model",
+
+        "Excel Reports":
+            REPORTS_PATH / "excel"
+    }
+
+    supported_extensions = [
+        ".csv",
+        ".txt",
+        ".png",
+        ".xlsx",
+        ".json"
+    ]
+
+    total_files = 0
+
+    available_sections = 0
+
+    for directory in sections.values():
+        if directory.exists():
+            files = [
+                path
+                for path in directory.rglob("*")
+                if path.is_file()
+                and path.suffix in supported_extensions
+            ]
+
+            total_files += len(files)
+
+            if files:
+                available_sections += 1
+
+    render_metrics([
+        (
+            "Available Reports",
+            total_files
+        ),
+        (
+            "Report Categories",
+            available_sections
+        ),
+        (
+            "Filtered Records",
+            format_number(len(df))
+        )
+    ], columns=3)
+
+    with st.container(border=True):
+        left, right = st.columns([3, 1])
+
+        with left:
+            st.subheader("Filtered Market Dataset")
+
+            st.caption(
+                "Export the dataset matching "
+                "your current dashboard filters."
+            )
+
+        with right:
+            download_csv(
+                df,
+                "agripulse_filtered_data.csv",
+                "↓ Download CSV",
+                "reports_filtered_export"
+            )
 
     st.subheader("Generated Reports")
 
-    sections = {
-        "EDA Reports": REPORTS_PATH / "eda",
-        "Statistical Reports":
-            REPORTS_PATH / "statistical_analysis",
-        "Predictive Model Reports":
-            REPORTS_PATH / "predictive_model"
-    }
-
     for title, directory in sections.items():
-        with st.expander(
-            title,
-            expanded=True
-        ):
+        with st.expander(title, expanded=True):
             if not directory.exists():
                 st.info(
                     "Reports have not been generated yet."
                 )
+
                 continue
 
             files = sorted(
                 path
                 for path in directory.rglob("*")
                 if path.is_file()
-                and path.suffix in [
-                    ".csv",
-                    ".txt",
-                    ".png",
-                    ".xlsx"
-                ]
+                and path.suffix in supported_extensions
             )
 
             if not files:
                 st.info("No reports available.")
+
                 continue
 
             for path in files:
-                left, right = st.columns([3, 1])
+                left, middle, right = st.columns(
+                    [4, 1, 1]
+                )
 
                 with left:
-                    st.write(
-                        path.stem.replace("_", " ").title()
+                    st.markdown(
+                        f"**{path.stem.replace('_', ' ').title()}**"
+                    )
+
+                    st.caption(
+                        f"{path.stat().st_size / 1024:,.1f} KB"
+                    )
+
+                with middle:
+                    st.caption(
+                        path.suffix.replace(".", "").upper()
                     )
 
                 with right:
                     st.download_button(
-                        "Download",
+                        "↓ Download",
                         data=path.read_bytes(),
                         file_name=path.name,
-                        key=str(path)
+                        key=f"report_{path}",
+                        use_container_width=True
                     )
 
     st.caption(
-        "Generated reports were created by the offline analysis "
-        "scripts and may not reflect current dashboard filters "
-        "or uploaded datasets."
+        "Generated reports belong to the datasets used "
+        "by the offline analysis scripts and may not "
+        "reflect current dashboard filters."
     )
 
 
-st.sidebar.title("🌾 AgriPulse")
+render_brand()
 
-st.sidebar.caption(
-    "Agricultural Market Intelligence"
-)
-
-page = st.sidebar.radio(
-    "Navigation",
-    [
-        "Executive Overview",
-        "Commodity Analytics",
-        "Regional Analysis",
-        "Statistical Analysis",
-        "Predictive Modelling",
-        "Data Quality",
-        "Reports & Downloads"
-    ]
-)
+page = render_navigation()
 
 st.sidebar.divider()
 
+render_section_label("Data Source")
+
+render_section_label("Data Source")
+
 uploaded_file = st.sidebar.file_uploader(
     "Upload Market Dataset",
-    type=["csv", "xlsx"]
+    type=["csv", "xlsx"],
+    label_visibility="collapsed"
 )
 
 quality_report = None
+
 invalid_records = None
 
 if uploaded_file is not None:
@@ -1555,14 +1979,22 @@ else:
     )
 
     if quality_path.exists():
-        quality_report = pd.read_csv(
-            quality_path
-        )
+        try:
+            quality_report = pd.read_csv(
+                quality_path
+            )
+
+        except pd.errors.EmptyDataError:
+            quality_report = None
 
     if invalid_path.exists():
-        invalid_records = pd.read_csv(
-            invalid_path
-        )
+        try:
+            invalid_records = pd.read_csv(
+                invalid_path
+            )
+
+        except pd.errors.EmptyDataError:
+            invalid_records = pd.DataFrame()
 
 if df.empty:
     st.warning(
@@ -1578,52 +2010,92 @@ df["arrival_date"] = pd.to_datetime(
 
 st.sidebar.divider()
 
-st.sidebar.subheader("Global Filters")
+render_section_label("Global Filters")
+
+st.sidebar.button(
+    "Reset All Filters",
+    on_click=reset_filters,
+    use_container_width=True
+)
 
 filtered_df = df.copy()
 
-for column, label in [
-    ("state", "State"),
-    ("district", "District"),
-    ("market", "Market"),
-    ("commodity", "Commodity"),
-    ("variety", "Variety"),
-    ("grade", "Grade")
-]:
-    filtered_df = filter_dataframe(
-        filtered_df,
-        column,
-        label
-    )
+with st.sidebar.expander(
+    "Location Filters",
+    expanded=True
+):
+    for column, label in [
+        ("state", "State"),
+        ("district", "District"),
+        ("market", "Market")
+    ]:
+        filtered_df = filter_dataframe(
+            filtered_df,
+            column,
+            label
+        )
+
+with st.sidebar.expander(
+    "Commodity Filters",
+    expanded=True
+):
+    for column, label in [
+        ("commodity", "Commodity"),
+        ("variety", "Variety"),
+        ("grade", "Grade")
+    ]:
+        filtered_df = filter_dataframe(
+            filtered_df,
+            column,
+            label
+        )
 
 st.sidebar.divider()
 
+render_section_label("Dataset Status")
+
 st.sidebar.metric(
     "Filtered Records",
-    f"{len(filtered_df):,}"
+    format_number(len(filtered_df))
 )
 
 st.sidebar.caption(
-    f"Total dataset records: {len(df):,}"
+    f"Total records: {len(df):,}"
+)
+
+st.sidebar.caption(
+    f"Coverage: {len(filtered_df) / len(df) * 100:.1f}%"
 )
 
 dates = df["arrival_date"].dropna()
 
 if not dates.empty:
+    if dates.nunique() == 1:
+        st.sidebar.caption(
+            f"Reporting date: {dates.min():%d %b %Y}"
+        )
+
+    else:
+        st.sidebar.caption(
+            f"Reporting period: "
+            f"{dates.min():%d %b %Y} — "
+            f"{dates.max():%d %b %Y}"
+        )
+
+if uploaded_file is not None:
     st.sidebar.caption(
-        f"Reporting period: "
-        f"{dates.min():%d %b %Y} — "
-        f"{dates.max():%d %b %Y}"
+        f"Source: {uploaded_file.name}"
     )
 
-st.sidebar.caption(
-    "Data source: data.gov.in "
-    "(default dataset)"
-)
+else:
+    st.sidebar.caption(
+        "Source: data.gov.in"
+    )
 
 if filtered_df.empty:
     st.warning(
-        "No records match the selected filters."
+        "No records match the selected filters. "
+        "Reset or modify your filters."
     )
 
     st.stop()
@@ -1642,13 +2114,17 @@ elif page == "Statistical Analysis":
 
 elif page == "Predictive Modelling":
     st.caption(
-        "The saved model and evaluation reports belong "
+        "The saved model and evaluation metrics belong "
         "to the original training dataset."
     )
 
     render_predictive_modelling(filtered_df)
 
 elif page == "Data Quality":
+    st.caption(
+        "Data quality metrics describe the complete dataset."
+    )
+
     render_data_quality(
         df,
         quality_report,
@@ -1660,7 +2136,13 @@ elif page == "Reports & Downloads":
 
 st.divider()
 
-st.caption(
-    "AgriPulse | Agricultural Market Analytics & "
-    "Price Intelligence Platform"
-)
+left, right = st.columns([4, 1])
+
+with left:
+    st.caption(
+        "AgriPulse © 2026 | Agricultural Market "
+        "Analytics & Price Intelligence Platform"
+    )
+
+with right:
+    st.caption("Version 1.0")
