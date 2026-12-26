@@ -41,7 +41,7 @@ COLORS = px.colors.qualitative.Safe
 
 
 st.set_page_config(
-    page_title="MandiIQ | Market Intelligence",
+    page_title="AgriPulse | Market Intelligence",
     page_icon="🌾",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -1417,7 +1417,7 @@ def render_reports(df):
 
     download_csv(
         df,
-        "mandiiq_filtered_data.csv",
+        "AgriPulse_filtered_data.csv",
         "Download Filtered CSV"
     )
 
@@ -1481,7 +1481,7 @@ def render_reports(df):
     )
 
 
-st.sidebar.title("🌾 MandiIQ")
+st.sidebar.title("🌾 AgriPulse")
 
 st.sidebar.caption(
     "Agricultural Market Intelligence"
@@ -1661,6 +1661,6 @@ elif page == "Reports & Downloads":
 st.divider()
 
 st.caption(
-    "MandiIQ | Agricultural Market Analytics & "
+    "AgriPulse | Agricultural Market Analytics & "
     "Price Intelligence Platform"
 )
