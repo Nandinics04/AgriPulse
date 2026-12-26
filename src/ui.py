@@ -61,8 +61,14 @@ def apply_styles():
         border-right: 1px solid rgba(128,128,128,0.18);
     }
 
+    [data-testid="stSidebarHeader"] {
+        padding: 0.4rem 0.8rem 0 !important;
+        min-height: 2rem !important;
+        height: 2rem !important;
+    }
+
     [data-testid="stSidebarUserContent"] {
-        padding: 1rem 0.8rem;
+        padding: 0.2rem 0.8rem 1rem !important;
     }
 
     [data-testid="stSidebar"]
@@ -160,44 +166,53 @@ def apply_styles():
     }
 
     [data-testid="stSidebar"] .stButton {
-        margin: 0 !important;
+        margin: 0 0 2px 0 !important;
         padding: 0 !important;
     }
 
-    [data-testid="stSidebar"] .stButton button {
+    [data-testid="stSidebar"] .stButton > button {
         width: 100%;
         min-height: 39px;
         height: 39px;
         padding: 0.4rem 0.75rem !important;
         border: 1px solid transparent;
         border-radius: 6px;
+        display: flex !important;
+        align-items: center !important;
         justify-content: flex-start !important;
         text-align: left !important;
         background: transparent;
         color: var(--text-color);
     }
 
-    [data-testid="stSidebar"] .stButton button
-    [data-testid="stMarkdownContainer"] {
+    [data-testid="stSidebar"] .stButton > button > div {
+        width: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 0.5rem;
+    }
+
+    [data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {
         width: 100%;
         text-align: left !important;
     }
 
-    [data-testid="stSidebar"] .stButton button p {
+    [data-testid="stSidebar"] .stButton > button p {
         width: 100%;
         text-align: left !important;
         font-size: 0.85rem !important;
         font-weight: 500;
         margin: 0 !important;
+        white-space: nowrap;
     }
 
-    [data-testid="stSidebar"] .stButton button:hover {
+    [data-testid="stSidebar"] .stButton > button:hover {
         background: rgba(5,150,105,0.09);
         color: #059669;
     }
 
-    [data-testid="stSidebar"]
-    .stButton button[kind="primary"] {
+    [data-testid="stSidebar"] .stButton > button[kind="primary"] {
         background: rgba(5,150,105,0.14) !important;
         color: var(--text-color) !important;
         border: 1px solid rgba(5,150,105,0.15);
@@ -205,8 +220,7 @@ def apply_styles():
         font-weight: 600;
     }
 
-    [data-testid="stSidebar"]
-    .stButton button[kind="primary"] p {
+    [data-testid="stSidebar"] .stButton > button[kind="primary"] p {
         color: var(--text-color) !important;
         font-weight: 600 !important;
     }
@@ -223,8 +237,7 @@ def apply_styles():
     }
 
     [data-testid="stExpander"] summary {
-        background: var(--secondary-background-color)
-            !important;
+        background: var(--secondary-background-color) !important;
         color: var(--text-color) !important;
         padding: 0.65rem 0.85rem;
     }
@@ -266,7 +279,8 @@ def apply_styles():
         display: flex;
         align-items: center;
         gap: 10px;
-        padding: 4px 5px 16px;
+        padding: 0 5px 10px;
+        margin-top: -4px;
     }
 
     .brand-logo {
@@ -298,13 +312,16 @@ def apply_styles():
     }
 
     .section-label {
+        display: block;
         color: var(--text-color);
         opacity: 0.65;
         font-size: 10px;
         font-weight: 600;
         letter-spacing: 1.4px;
         text-transform: uppercase;
-        margin: 12px 5px 5px;
+        margin: 12px 5px 8px;
+        padding: 0;
+        line-height: 1.4;
     }
 
     .breadcrumb {
@@ -367,28 +384,28 @@ def render_theme_toggle():
 
 def render_navigation():
     pages = {
-        "Executive Overview": "▦",
-        "Commodity Analytics": "▥",
-        "Regional Analysis": "◎",
-        "Statistical Analysis": "∿",
-        "Predictive Modelling": "◇",
-        "Data Quality": "✓",
-        "Reports & Downloads": "↓"
+        "Executive Overview": ":material/dashboard:",
+        "Commodity Analytics": ":material/bar_chart:",
+        "Regional Market Analysis": ":material/public:",
+        "Statistical Analysis": ":material/analytics:",
+        "Predictive Modelling": ":material/trending_up:",
+        "AI Market Analyst": ":material/auto_awesome:",
+        "Data Quality": ":material/verified:",
+        "Reports & Exports": ":material/download:"
     }
 
     if "active_page" not in st.session_state:
         st.session_state.active_page = "Executive Overview"
 
-    render_section_label("Workspace")
-
     for page, icon in pages.items():
         active = st.session_state.active_page == page
 
         if st.sidebar.button(
-            f"{icon}  {page}",
+            page,
+            icon=icon,
             key=f"nav_{page}",
             type="primary" if active else "secondary",
-            use_container_width=True
+            width="stretch"
         ):
             st.session_state.active_page = page
             st.rerun()
@@ -461,7 +478,7 @@ def render_chart(fig, height=340, key=None):
 
     st.plotly_chart(
         fig,
-        use_container_width=True,
+        width="stretch",
         theme="streamlit",
         key=key,
         config={
