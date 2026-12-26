@@ -1,0 +1,3 @@
+state,sample_size,test_statistic,p_value,conclusion
+Maharashtra,12,0.9065840594154897,0.19284960827362935,Normality not rejected
+Tamil Nadu,68,0.8736541312965008,5.360740898007283e-06,Reject normality

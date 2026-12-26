@@ -1,0 +1,2 @@
+test,number_of_groups,test_statistic,p_value,conclusion
+Levene's Test,2,3.0326218709722843,0.08554859022578368,Equal variances not rejected

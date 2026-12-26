@@ -1,0 +1,379 @@
+commodity,variety,grade,total_records,average_price,average_spread,maximum_spread,average_spread_pct
+Pumpkin,Pumpkin,Medium,5,2240.0,5940.0,28000.0,206.03
+Spinach,Spinach,Faq,9,1572.22,3455.56,27500.0,139.31
+Pomegranate,Other,Local,7,6692.86,6721.43,16000.0,122.77
+Pomegranate,Pomogranate,Medium,10,9996.0,4800.0,14500.0,81.72
+Mousambi(Sweet Lime),Other,Local,5,3000.0,2320.0,4200.0,78.68
+Onion,Red,Local,8,1714.62,1110.25,1418.0,69.91
+Orange,Other,Local,5,3393.6,2380.0,4000.0,69.32
+Pineapple,Pine Apple,Medium,9,4438.89,1053.33,3680.0,64.08
+Apple,Other,Local,6,9575.0,4783.33,14000.0,62.29
+Chilly Capsicum,Other,Local,5,3170.0,1840.0,3000.0,58.74
+Lemon,Other,Local,5,4850.0,3030.0,8400.0,58.18
+Guava,Other,Medium,11,2481.82,1227.27,4000.0,54.03
+Ber(Zizyphus/Borehannu),Ber(Zizyphus),Medium,6,4283.33,1583.33,4000.0,51.1
+Kinnow,Other,Medium,6,2466.67,1083.33,2500.0,50.2
+Apple,Apple,Medium,16,9593.75,4637.5,20000.0,47.41
+Tomato,Other,Medium,14,1767.86,739.29,1200.0,46.67
+Apple,Other,Medium,11,7359.09,4000.0,14000.0,46.26
+Guava,Other,Local,5,2006.4,1000.0,2500.0,45.47
+Papaya,Other,Local,7,2267.86,728.57,3000.0,45.37
+Coriander(Leaves),Other,Local,8,1970.5,1092.5,3500.0,45.32
+Onion,Other,Local,9,2505.56,844.44,2300.0,44.86
+Grapes,Green,Medium,6,7396.67,2820.0,7660.0,44.6
+Cauliflower,Other,Medium,6,1775.0,766.67,1500.0,43.72
+Garlic,Other,Local,8,13062.5,5781.25,14000.0,43.61
+Sweet Potato,Sweet Potato,Local,6,2050.0,866.67,2000.0,42.26
+Banana,Banana - Ripe,Grade A,5,2440.0,980.0,2000.0,42.1
+Brinjal,Other,Medium,6,1800.0,766.67,2000.0,42.03
+Methi(Leaves),Methi,Local,8,2300.0,912.5,2000.0,41.98
+Green Chilli,Other,Medium,5,3870.0,1600.0,3000.0,41.67
+Potato,Other,Medium,14,1191.43,416.43,1000.0,41.6
+Grapes,Other,Medium,6,14166.67,5333.33,12000.0,40.66
+Chikoos(Sapota),Other,Medium,9,5111.11,1777.78,3000.0,39.83
+Orange,Other,Medium,5,5150.0,2260.0,7000.0,39.79
+Potato,Local,Faq,7,1153.57,480.71,1000.0,39.76
+Tomato,Tomato,Local,22,1652.27,501.14,1500.0,39.67
+Ridgeguard(Tori),Other,Faq,5,4480.0,1320.0,3400.0,39.39
+Potato,Potato,Faq,33,1923.48,549.55,2200.0,38.53
+Apple,Apple,Local,7,8042.86,3457.14,8000.0,38.31
+Chikoos(Sapota),Other,Local,6,3675.0,1100.0,2100.0,37.48
+Garlic,Garlic,Faq,20,14822.75,4415.25,11900.0,37.42
+Onion,Onion,Local,8,2587.5,937.5,2700.0,37.34
+Raddish,Other,Medium,5,1230.0,460.0,1200.0,37.0
+Kinnow,Kinnow,Grade A,5,3279.6,1340.0,5700.0,36.76
+Ginger(Green),Green Ginger,Medium,7,6342.86,2642.86,10000.0,36.72
+Coriander(Leaves),Coriander,Faq,9,3922.22,1185.0,2000.0,36.26
+Methi(Leaves),Methi,Faq,5,2760.0,744.0,1000.0,35.47
+Kinnow,Kinnow,Medium,13,3876.92,1638.46,10000.0,35.25
+Cabbage,Cabbage,Faq,37,1561.19,425.62,1500.0,34.96
+Coriander(Leaves),Coriander,Local,9,3155.56,944.44,2500.0,34.85
+Guava,Guava,Medium,18,4305.83,1272.78,3300.0,34.79
+Pomegranate,Other,Medium,11,9454.55,2772.73,5000.0,34.51
+Onion,Onion,Faq,36,3238.61,660.56,2250.0,34.43
+Cucumbar(Kheera),Other,Local,18,2606.11,892.22,4500.0,34.29
+Lime,Other,Local,5,3500.0,1400.0,4500.0,34.05
+Pea Pod/Pea Cod/हरी मटर,Other,Medium,5,2910.0,940.0,2000.0,34.03
+Banana - Green,Other,Faq,5,4060.0,860.0,2500.0,34.0
+Banana,Banana - Ripe,Local,5,2460.0,860.0,2500.0,33.73
+Cauliflower,Other,Local,23,1450.35,469.3,3000.0,33.63
+Tomato,Hybrid,Faq,9,1718.33,332.22,500.0,33.07
+Bottle Gourd,Other,Faq,9,2416.67,755.56,2500.0,32.96
+Cucumbar(Kheera),Cucumbar,Medium,14,2307.14,685.71,1500.0,32.53
+Cauliflower,Cauliflower,Faq,34,2018.24,515.88,1900.0,32.53
+Bottle Gourd,Other,Local,11,2243.18,572.73,1500.0,32.37
+Potato,Potato,Local,17,1229.71,352.94,1500.0,32.24
+Drumstick,Drumstick,Faq,8,10118.75,1812.5,5000.0,32.21
+Onion,Other,Medium,15,3143.33,826.67,2000.0,32.13
+Tomato,Tomato,Medium,16,2087.5,487.5,1400.0,31.87
+Raddish,Raddish,Medium,12,1181.25,304.17,600.0,31.78
+Chikoos(Sapota),Sapota,Medium,5,5140.0,1547.0,2800.0,31.69
+Cauliflower,Cauliflower,Local,32,1772.66,435.94,1650.0,31.47
+Pumpkin,Other,Local,10,1119.0,378.5,1000.0,31.04
+Ridgeguard(Tori),Ridgeguard(Tori),Faq,6,3235.83,871.67,2200.0,30.93
+Carrot,Other,Medium,8,1718.75,525.0,1000.0,30.92
+Papaya,Papaya,Medium,9,2933.56,445.0,1200.0,30.87
+Mousambi(Sweet Lime),Mousambi,Grade B,5,4120.0,940.0,1000.0,30.78
+Peas Wet,Peas Wet,Medium,8,2775.0,825.0,1000.0,30.61
+Methi(Leaves),Other,Local,7,1971.71,695.29,1900.0,30.61
+Red Gram/Arhar/Tur(Whole),Arhar (Whole),Faq,5,9071.0,2711.0,4180.0,30.17
+Tomato,Tomato,Grade B,6,1910.67,508.33,1000.0,29.86
+Ashgourd,Ashgourd,Faq,8,2400.0,650.0,1200.0,29.8
+Brinjal,Brinjal,Medium,15,1960.27,520.0,1800.0,29.79
+Guar,Other,Local,5,7000.0,2000.0,3000.0,29.76
+Ridgeguard(Tori),Other,Local,7,4900.0,1342.86,3000.0,29.6
+Raddish,Raddish,Faq,18,1009.44,252.22,700.0,29.55
+Tomato,Local,Faq,7,1314.29,342.86,700.0,29.42
+Sweet Potato,Sweet Potato,Faq,8,2575.0,662.5,1500.0,29.4
+Brinjal,Brinjal,Local,31,2237.1,533.87,2500.0,29.23
+Lemon,Other,Faq,13,4696.38,884.85,4200.0,29.21
+Mousambi(Sweet Lime),Other,Medium,5,3310.0,820.0,1000.0,29.01
+Potato,Local,Local,5,1130.0,300.0,600.0,28.74
+Cabbage,Other,Local,24,1260.83,287.08,1000.0,28.7
+Pumpkin,Other,Faq,12,2395.83,758.33,4000.0,28.64
+Ginger(Green),Other,Medium,6,5491.67,1233.33,2400.0,28.37
+Brinjal,Round/Long,Faq,8,2068.75,550.0,1500.0,28.16
+Cucumbar(Kheera),Cucumbar,Faq,28,2484.68,657.93,2000.0,28.1
+Carrot,Carrot,Local,15,1843.33,453.33,2100.0,28.07
+Mousambi(Sweet Lime),Mousambi,Medium,8,4250.0,837.5,1100.0,28.0
+Little Gourd(Kundru),Other,Faq,9,4638.89,1388.89,6500.0,27.97
+Groundnut,Local,Grade Range-1,5,7831.6,2043.8,3868.0,27.92
+Cabbage,Cabbage,Medium,18,1878.89,383.33,1000.0,27.89
+Cauliflower,Other,Faq,14,3817.86,1064.29,10000.0,27.74
+Brinjal,Brinjal,Faq,43,2599.47,541.02,2000.0,27.55
+Pumpkin,Pumpkin,Faq,20,1786.25,477.5,1800.0,27.41
+Carrot,Carrot,Faq,32,2873.44,631.56,2200.0,27.26
+Potato,Potato,Medium,15,1872.0,360.73,800.0,27.1
+Tomato,Tomato,Faq,38,2355.03,535.92,2600.0,27.0
+Lemon,Lemon,Faq,9,5304.78,1060.67,3000.0,26.92
+Green Chilli,Other,Local,20,3388.25,1038.75,3000.0,26.91
+Spinach,Spinach,Medium,8,1337.5,325.0,500.0,26.89
+Sweet Potato,Sweet Potato,Medium,6,3208.33,816.67,2000.0,25.99
+Raddish,Other,Faq,10,831.0,194.0,800.0,25.97
+Bhindi(Ladies Finger),Other,Faq,12,4041.67,1058.33,4000.0,25.85
+Papaya,Other,Medium,9,2688.89,577.78,1000.0,25.42
+Jowar(Sorghum),Jowar ( White),Faq,6,5012.5,1329.17,3400.0,25.33
+Cluster Beans,Cluster Beans,Faq,11,3866.82,902.27,3025.0,25.24
+Cabbage,Other,Medium,5,1140.0,285.0,500.0,25.19
+Cowpea(Veg),Cowpea (Veg),Faq,12,4516.67,1166.67,6000.0,25.05
+Bhindi(Ladies Finger),Bhindi,Faq,35,3755.8,850.46,4000.0,24.91
+Banana,Other,Medium,18,3016.67,791.67,4000.0,24.84
+Bottle Gourd,Bottle Gourd,Faq,29,1834.17,441.62,2500.0,24.72
+Brinjal,Other,Faq,17,3117.65,734.12,6000.0,24.66
+Bhindi(Ladies Finger),Other,Local,20,4285.0,1026.25,2200.0,24.65
+Pumpkin,Other,Medium,8,1481.25,375.0,800.0,24.52
+Ginger(Green),Other,Local,14,5512.5,1028.57,3000.0,24.36
+Ginger(Green),Green Ginger,Faq,21,6656.43,1579.05,6000.0,24.24
+Groundnut,Bold,Faq,5,7084.6,1708.0,2705.0,24.24
+Carrot,Carrot,Medium,16,2534.38,512.5,1000.0,24.13
+Groundnut,Other,Local,6,6923.83,1718.33,3175.0,24.03
+Beetroot,Beetroot,Faq,20,3565.0,665.0,2000.0,23.7
+French Beans(Frasbean),Other,Faq,13,3815.38,769.23,2500.0,23.6
+Cauliflower,Other,Grade B,6,1833.33,353.33,600.0,23.33
+Cabbage,Other,Faq,20,1820.0,295.0,700.0,23.32
+Peas Wet,Peas Wet,Faq,8,2681.25,625.0,1000.0,23.31
+Green Chilli,Green Chilly,Medium,15,3327.33,840.0,3500.0,23.2
+Colacasia,Colacasia,Faq,6,4758.33,916.67,2500.0,23.17
+Cucumbar(Kheera),Other,Faq,14,2928.57,714.29,3000.0,22.97
+Raddish,Other,Local,20,1212.4,286.0,1500.0,22.91
+Turnip,Turnip,Faq,7,1414.29,328.57,500.0,22.71
+Orange,Orange,Medium,9,6583.33,1555.56,4000.0,22.66
+Black Gram(Urd Beans)(Whole),Other,Local,8,7280.25,1619.12,2898.0,22.6
+Onion,Onion,Medium,8,2750.0,575.0,1200.0,22.45
+Brinjal,Other,Local,95,2756.26,603.05,8000.0,21.97
+Tomato,Local,Local,45,1710.04,320.0,1000.0,21.87
+Tomato,Other,Local,59,1724.58,328.31,1000.0,21.77
+Lemon,Lemon,Medium,6,6158.33,1250.0,2000.0,21.77
+Banana,Medium,Medium,6,2983.33,666.67,1300.0,21.76
+Lemon,Other,Medium,6,6916.67,1316.67,4000.0,21.7
+Sweet Pumpkin,Sweet Pumpkin,Faq,5,1860.0,360.0,500.0,21.63
+Spinach,Other,Local,13,1131.54,214.69,1300.0,21.5
+French Beans(Frasbean),French Beans (Frasbean),Faq,8,4582.29,550.0,1500.0,21.39
+Raddish,Raddish,Grade B,5,1340.0,270.0,400.0,21.27
+Green Chilli,Green Chilly,Faq,43,4365.16,775.0,4000.0,21.26
+Onion,Nasik,Faq,7,2835.71,478.57,1500.0,21.22
+Potato,Other,Faq,32,1145.11,209.53,700.0,21.17
+Mango(Raw-Ripe),Mango - Raw-Ripe,Faq,7,6800.0,1157.14,2000.0,21.15
+Cauliflower,Cauliflower,Medium,21,2216.86,371.43,1200.0,20.94
+French Beans(Frasbean),Other,Medium,6,3208.33,483.33,1000.0,20.87
+Capsicum,Capsicum,Faq,20,3952.5,630.0,2500.0,20.86
+Corriander Seed,Other,Local,5,11895.0,2392.0,4650.0,20.75
+Apple,Apple,Grade A,7,9570.0,2028.57,4000.0,20.65
+Bitter Gourd,Bitter Gourd,Faq,24,4216.79,702.33,3000.0,20.65
+Spinach,Spinach,Local,11,1077.27,227.27,1000.0,20.65
+Banana,Besrai,Local,73,4791.78,1098.63,11000.0,20.54
+Banana,Other,Local,21,4254.76,830.95,8000.0,20.51
+Bottle Gourd,Bottle Gourd,Grade A,6,1166.67,125.0,400.0,20.5
+Banana,Banana - Ripe,Medium,10,3410.0,530.0,1000.0,20.34
+Capsicum,Capsicum,Medium,12,3450.83,775.0,3000.0,20.19
+Pea Pod/Pea Cod/हरी मटर,Other,Local,6,2185.98,583.33,2000.0,20.1
+Potato,Potato,Grade A,5,1380.0,240.0,1200.0,20.0
+"Sesamum(Sesame,Gingelly,Til)",Black,Faq,5,13520.0,2839.0,8500.0,19.84
+Garlic,Other,Faq,8,9076.88,1653.75,9000.0,19.79
+Carrot,Other,Faq,13,3083.08,400.0,600.0,19.53
+Pea Pod/Pea Cod/हरी मटर,Other,Faq,10,2945.0,540.0,1000.0,19.37
+Carrot,Other,Local,24,2219.92,435.71,1400.0,19.33
+Cummin Seed(Jeera),Other,Local,5,22127.0,4142.0,9450.0,19.28
+Pineapple,Other,Medium,5,4580.0,800.0,1000.0,19.1
+Cabbage,Cabbage,Grade B,6,1261.67,208.33,400.0,19.07
+Bottle Gourd,Bottle Gourd,Medium,15,1977.67,356.67,1000.0,19.03
+Tapioca,Tapioca,Faq,5,3840.0,700.0,1000.0,18.5
+Water Melon,Water Melon,Local,19,2273.68,389.47,500.0,18.37
+Snakeguard,Other,Faq,6,3583.33,650.0,2500.0,18.26
+Groundnut,Other,Faq,16,7510.77,1263.38,3500.0,18.22
+Cummin Seed(Jeera),Cummin Seed(Jeera),Faq,9,23637.22,4178.33,10850.0,18.2
+Tomato,Other,Faq,28,1931.55,275.0,1000.0,17.7
+Green Chilli,Other,Faq,14,6344.39,1257.14,10000.0,17.32
+Mango(Raw-Ripe),Mango - Raw-Ripe,Local,96,8220.83,1426.04,6000.0,17.24
+Banana,Karpura,Local,17,5435.29,929.41,4500.0,17.19
+Amaranthus,Amaranthus,Faq,8,4025.0,650.0,2000.0,17.15
+Groundnut,G20,Faq,6,7324.17,1250.0,2250.0,17.14
+Ashgourd,Other,Faq,10,2620.0,480.0,2500.0,16.39
+Bottle Gourd,Bottle Gourd,Local,182,2228.57,330.49,1500.0,16.17
+Peas Wet,Other,Local,7,2714.29,414.29,700.0,15.88
+Green Chilli,Green Chilly,Grade B,5,4140.0,700.0,2000.0,15.77
+Snakeguard,Snakeguard,Faq,9,3477.78,566.67,1200.0,15.69
+Beetroot,Beetroot,Medium,9,2844.44,455.56,1000.0,15.58
+Banana,Palayamthodan,Medium,7,3300.0,514.29,1200.0,15.46
+Soyabean,Other,Faq,5,6998.4,1032.2,3500.0,15.41
+Potato,Red Nanital,Local,84,3910.12,602.38,3500.0,15.37
+Raddish,Raddish,Local,175,2590.01,358.86,3200.0,15.36
+Baby Corn,Baby Corn,Grade A,9,2944.44,444.44,500.0,15.31
+Cabbage,Cabbage,Local,157,2559.87,300.0,1000.0,15.21
+Ground Nut Seed,Ground Nut Seed,Faq,5,8745.0,1231.0,2950.0,15.19
+Amaranthus,Amaranthus,Local,168,2859.23,404.76,1000.0,15.17
+Pomegranate,Pomogranate,Local,33,15787.88,1878.79,12000.0,15.15
+Jasmine,Jasmine,Local,6,81583.33,9833.33,20000.0,15.11
+Jowar(Sorghum),Other,Local,7,3793.57,486.57,2500.0,15.04
+Bengal Gram(Gram)(Whole),Other,Local,11,6624.36,972.64,1820.0,14.93
+Bajra(Pearl Millet/Cumbu),Other,Local,8,2532.38,356.12,1555.0,14.91
+Cauliflower,Cauliflower,Grade B,6,2022.67,233.33,400.0,14.83
+Banana - Green,Banana - Green,Medium,7,4628.57,628.57,2000.0,14.82
+Bitter Gourd,Bitter Gourd,Medium,9,3740.0,511.11,1000.0,14.72
+Tomato,Deshi,Local,114,2063.09,286.91,1000.0,14.68
+Pumpkin,Pumpkin,Local,168,2168.99,283.45,1000.0,14.6
+Banana - Green,Banana - Green,Faq,16,4144.69,445.62,1100.0,14.55
+Elephant Yam(Suran)/Amorphophallus,Amorphophallus,Faq,6,4050.0,583.33,1200.0,14.53
+Onion,Other,Faq,20,2547.95,375.0,1000.0,14.5
+Cucumbar(Kheera),Cucumbar,Local,100,3797.0,463.0,4000.0,14.31
+Cluster Beans,Cluster Beans,Medium,5,4020.0,680.0,2000.0,14.2
+Apple,Apple,Grade B,6,9583.33,1650.0,4000.0,14.17
+Tube Rose(Loose),Tube Rose (Loose),Local,8,9812.5,1125.0,4000.0,14.16
+Brinjal,Other,Grade B,5,1960.0,210.0,400.0,14.14
+Potato,Other,Local,79,3605.7,416.46,2000.0,14.01
+Garlic,Garlic,Local,81,22196.3,2916.05,16000.0,13.99
+Black Gram(Urd Beans)(Whole),Other,Faq,15,8525.6,1146.33,4000.0,13.97
+Wheat,Local,Local,5,2923.0,403.0,655.0,13.85
+Tender Coconut,Tender Coconut,Local,69,4072.46,495.65,2000.0,13.84
+Brinjal,Round,Local,108,3627.78,487.04,2000.0,13.79
+Ashgourd,Gouard,Local,152,2108.88,273.03,600.0,13.75
+Green Avare(W),Green Avare (W),Local,106,5616.98,790.57,8000.0,13.69
+Groundnut,Local,Faq,6,7758.33,1070.0,2045.0,13.67
+Pomegranate,Pomogranate,Grade B,6,10750.0,1566.67,4000.0,13.63
+Wheat,Lokwan,Faq,6,2878.33,400.0,675.0,13.51
+Cauliflower,Ranchi,Local,121,3492.15,420.66,1000.0,13.19
+Maize,Hybrid/Local,Faq,8,2568.75,334.38,1125.0,13.19
+Bhindi(Ladies Finger),Bhindi,Local,188,3301.86,404.26,5000.0,13.15
+Drumstick,Other,Faq,5,11160.0,620.0,2000.0,13.1
+Chikoos(Sapota),Sapota,Local,68,4611.76,562.5,3500.0,13.05
+Apple,American,Local,24,18739.58,2312.5,16000.0,12.92
+Papaya,Papaya,Local,135,3674.26,434.44,1700.0,12.91
+Grapes,Annabesahai,Local,24,9168.75,1229.17,10000.0,12.85
+Onion,Bellary,Local,159,4160.69,531.45,2500.0,12.84
+Banana,Poovan,Local,12,4712.5,591.67,1000.0,12.83
+Onion,Onion,Grade A,8,2593.75,300.0,1100.0,12.71
+Brinjal,Brinjal,Grade A,7,1871.43,228.57,800.0,12.7
+Green Chilli,Green Chilly,Local,189,5675.13,658.47,4000.0,12.69
+Cotton,Other,Local,9,9187.0,1141.67,2265.0,12.57
+Beetroot,Other,Faq,7,3471.43,342.86,800.0,12.53
+Bitter Gourd,Bitter Gourd,Local,114,4737.72,539.47,3000.0,12.5
+Bajra(Pearl Millet/Cumbu),Local,Local,5,2545.0,321.0,625.0,12.48
+Bitter Gourd,Other,Local,76,4712.5,540.79,2500.0,12.46
+Green Gram(Moong)(Whole),Green (Whole),Faq,9,8869.44,1231.78,4000.0,12.38
+Pumpkin,Other,Grade A,6,1445.0,141.5,300.0,12.24
+Beetroot,Beetroot,Local,138,4148.91,509.42,3000.0,12.22
+Onion,Big,Faq,9,4300.0,522.22,1200.0,12.21
+Chow Chow,Chow Chow,Local,126,2780.95,322.22,1000.0,12.14
+Onion Green,Onion Green,Local,155,8722.9,987.74,4000.0,12.14
+Black Gram(Urd Beans)(Whole),Black Gram (Whole),Faq,10,9565.2,1180.6,2550.0,11.89
+Banana - Green,Banana - Green,Local,167,3386.23,362.87,1000.0,11.84
+Guar Seed(Cluster Beans Seed),Other,Faq,7,7205.57,820.71,2525.0,11.83
+Lemon,Lemon,Local,158,10395.89,1065.82,5000.0,11.83
+Betal Leaves,Mysore,Local,13,16307.69,2000.0,8000.0,11.8
+Sweet Corn,Sweet Corn,Local,48,3722.92,429.17,1000.0,11.76
+Custard Apple(Sharifa),Custard Apple(Sharifa),Local,25,4794.0,532.0,1000.0,11.61
+Mousambi(Sweet Lime),Mousambi,Local,33,5236.36,557.58,1000.0,11.6
+Carrot,Pusakesar,Local,132,5037.88,550.0,2400.0,11.57
+Green Gram(Moong)(Whole),Other,Faq,6,7568.5,1013.5,4000.0,11.55
+Bengal Gram(Gram)(Whole),Desi (Whole),Faq,7,6583.71,790.71,1700.0,11.52
+Guava,Guava Allahabad,Local,95,7129.47,772.63,2000.0,11.46
+Banana,Other,Grade B,6,2900.0,325.0,1000.0,11.36
+Soyabean,Soyabeen,Faq,15,7218.73,809.4,4052.0,11.27
+Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,107,4181.78,467.29,1000.0,11.27
+Green Avare(W),Other,Local,53,5430.19,600.0,2400.0,11.15
+Snakeguard,Snakeguard,Local,161,3326.09,357.76,1500.0,11.1
+Knool Khol,Knool Khol,Local,82,3922.56,389.02,1000.0,11.04
+Bhindi(Ladies Finger),Bhindi,Medium,10,3680.4,450.0,1000.0,11.04
+Rose(Local),Rose (Local),Local,31,14185.48,1338.71,6000.0,10.99
+Soyabean,Local,Local,10,9000.0,1000.0,2000.0,10.97
+Beans,Beans (Whole),Local,134,4950.0,511.19,2400.0,10.95
+Ridgeguard(Tori),Ridgeguard(Tori),Local,157,4560.19,482.17,1500.0,10.94
+Bitter Gourd,Other,Faq,13,5438.46,784.62,6000.0,10.89
+Gur(Jaggery),Jaggery,Faq,6,4356.83,467.17,1380.0,10.83
+Tapioca,Tapioca,Local,89,3443.26,358.43,1000.0,10.81
+Colacasia,Other,Faq,7,5350.0,500.0,1200.0,10.72
+Marigold(Calcutta),Marigold(Calcutta),Local,26,12105.77,1096.15,5000.0,10.53
+Wheat,Other,Faq,27,2963.28,331.78,1100.0,10.52
+Amla(Nelli Kai),Amla,Local,75,6612.0,642.67,2000.0,10.51
+Turnip,Turnip,Local,21,3469.05,359.52,1000.0,10.51
+Drumstick,Drumstick,Local,136,11638.24,1134.56,5000.0,10.45
+Cowpea(Veg),Cowpea (Veg),Local,72,3997.92,361.11,1000.0,10.44
+Paddy(Common),Other,Local,9,2726.22,292.33,1050.0,10.31
+Yam(Ratalu),Yam (Ratalu),Local,86,5352.33,531.4,2000.0,10.28
+Drumstick,Drumstick,Medium,6,9441.67,983.33,3000.0,10.22
+Banana,Poovan,Medium,6,5716.67,550.0,1000.0,10.19
+Mustard,Mustard,Faq,8,7778.75,767.38,3090.0,10.15
+Karbuja(Musk Melon),Karbhuja,Local,6,5058.33,483.33,1000.0,10.0
+Brinjal,Other,Grade A,6,2030.0,133.33,400.0,9.92
+Wheat,Other,Local,18,2790.28,277.94,805.0,9.86
+Cotton,Without Ginned Cotton,Faq,19,9536.21,930.42,4005.0,9.85
+Cluster Beans,Cluster Beans,Local,161,3714.29,352.8,1200.0,9.8
+"Sesamum(Sesame,Gingelly,Til)",White,Faq,10,13377.8,1326.5,5250.0,9.78
+Maize,Other,Faq,9,2744.44,262.67,550.0,9.73
+Castor Seed,Castor Seed,Faq,7,7295.38,689.46,2430.0,9.69
+Cabbage,Cabbage,Grade A,6,1366.67,133.33,800.0,9.52
+Coriander(Leaves),I Sort,Local,153,4380.72,408.5,1000.0,9.47
+Sweet Potato,Hosur Red,Local,87,4733.91,428.74,1000.0,9.41
+Red Gram/Arhar/Tur(Whole),Arhar (Whole),Local,21,5742.86,533.33,4000.0,9.39
+Cotton,Other,Faq,14,9407.14,859.64,4000.0,9.23
+Ginger(Green),Green Ginger,Local,136,7806.03,730.29,6000.0,9.22
+Thondekai,Thondekai,Local,96,4392.19,380.21,1500.0,9.03
+Cucumbar(Kheera),Cucumbar,Grade B,6,3341.67,200.0,500.0,9.01
+Lime,Lime,Local,53,7068.87,696.23,4000.0,9.01
+Maize,Other,Local,6,2573.5,225.0,450.0,8.89
+Mint(Pudina),Mint(Pudina),Local,154,4312.66,379.22,1000.0,8.89
+Bhindi(Ladies Finger),Bhindi,Grade A,7,3928.57,357.14,1000.0,8.78
+Orange,Darjeeling,Local,26,8932.69,826.92,2000.0,8.72
+Cotton,Cotton (Unginned),Local,7,8939.29,772.14,1230.0,8.71
+Colacasia,Colacasia,Local,65,5795.38,480.0,1500.0,8.65
+Coconut,Coconut,Local,169,5427.22,440.24,1000.0,8.64
+Banana,Red Banana,Local,42,7828.57,633.33,1000.0,8.47
+Tamarind Fruit,Tamarind Fruit,Local,21,13926.19,1100.0,3000.0,8.39
+Cucumbar(Kheera),Cucumbar,Grade A,8,2950.0,212.5,900.0,8.35
+Groundnut,Local,Local,7,7637.14,635.71,1850.0,8.28
+Soyabean,Other,Local,14,7160.71,585.93,1401.0,8.18
+Ginger(Green),Other,Faq,15,7318.24,820.0,8000.0,8.1
+Kakada,Kakada,Local,5,85000.0,6000.0,10000.0,8.1
+Green Peas,Green Peas,Local,61,6200.0,509.84,1500.0,8.1
+Groundnut,Big (With Shell),Local,45,7631.11,600.0,2000.0,7.93
+Pineapple,Pine Apple,Local,14,6482.14,535.71,2000.0,7.92
+Onion,Other,Grade B,5,2840.0,220.0,400.0,7.65
+Red Gram/Arhar/Tur(Whole),Other,Faq,29,9317.76,658.12,3725.0,7.47
+Maize,Local,Faq,34,2560.97,183.85,2465.0,7.33
+Capsicum,Capsicum,Local,76,6476.32,452.63,1000.0,7.29
+Paddy(Common),Paddy,Local,20,2459.05,188.45,1315.0,7.18
+Mushroom,Mushroom,Local,28,23169.64,1517.86,5000.0,7.03
+Indian Beans(Seam),Indian Beans (Seam),Local,63,6526.98,434.92,1000.0,6.81
+Bitter Gourd,Bitter Gourd,Grade A,7,4057.14,271.43,1000.0,6.6
+Carrot,Carrot,Grade A,7,2450.0,185.71,1000.0,6.38
+Cauliflower,Cauliflower,Grade A,6,1741.67,100.0,300.0,6.36
+Maize,Yellow,Faq,10,2623.0,163.1,420.0,6.15
+Guar Seed(Cluster Beans Seed),Other,Local,7,7087.14,412.86,1245.0,6.11
+Paddy(Fine/Superfine/Grade A),B P T,Faq,7,2861.29,186.57,800.0,6.1
+Bengal Gram(Gram)(Whole),Other,Faq,16,6919.88,444.62,1330.0,6.06
+Paddy(Common),Other,Faq,25,2912.27,190.44,1040.0,6.02
+Cotton,Shanker 6 (B) 30Mm Fine,Faq,9,9433.33,563.33,1250.0,5.96
+Bajra(Pearl Millet/Cumbu),Other,Faq,10,2883.84,180.2,600.0,5.62
+Carrot,Other,Grade A,6,3158.83,166.67,500.0,5.59
+Brinjal,Arkasheela Mattigulla,Grade A,6,3766.67,170.07,400.0,5.5
+Mustard,Other,Local,9,7847.67,427.33,1951.0,5.45
+Green Chilli,Green Chilly,Grade A,8,3525.0,250.0,1000.0,5.05
+Paddy(Common),Paddy,Faq,36,2764.72,138.58,1000.0,5.0
+Mustard,Other,Faq,8,7638.61,342.75,999.0,4.64
+Soyabean,Yellow,Faq,22,7191.27,327.86,1110.0,4.51
+Black Gram(Urd Beans)(Whole),Local,Local,5,8670.0,345.0,1100.0,4.01
+Wheat,Mill Quality,Non-Faq,7,2550.57,98.57,485.0,3.82
+Potato,Jyoti,Faq,9,1124.44,37.78,80.0,3.77
+Rice(Fine/Superfine/Grade A),Fine,Faq,5,4820.0,173.0,200.0,3.63
+Gram Raw(Chholia),Other,Faq,5,7893.5,300.7,1333.0,3.59
+Bajra(Pearl Millet/Cumbu),Other,Non-Faq,5,2558.0,93.0,350.0,3.53
+Wheat,Wheat,Faq,21,2674.43,86.62,740.0,3.23
+Banana,Nendra Bale,Grade A,8,5793.75,162.5,200.0,2.88
+Castor Seed,Other,Local,6,7602.83,213.33,350.0,2.79
+Soyabean,Soyabeen,Non-Faq,5,6915.6,196.0,590.0,2.78
+Maize,Local,Non-Faq,16,2541.31,70.25,289.0,2.75
+Wood,Other,Faq,6,605.98,24.17,145.0,2.58
+Paddy(Common),Dhan,Non-Faq,5,3151.0,96.0,380.0,2.53
+Masur Dal,Masur Dal,Faq,7,10835.71,271.43,500.0,2.5
+Castor Seed,Castor Seed,Local,13,7407.04,161.92,390.0,2.21
+Castor Seed,Other,Faq,8,7490.88,142.5,265.0,1.9
+Paddy(Common),Common,Faq,31,2311.26,39.68,700.0,1.88
+Paddy(Common),Dhan,Faq,6,2904.33,38.5,90.0,1.46
+Wheat,Wheat,Non-Faq,7,2696.29,38.43,150.0,1.36
+Wheat,Dara,Faq,8,2686.69,29.38,215.0,1.08
+Wheat,Mill Quality,Faq,12,2573.75,26.67,90.0,1.03
+Paddy(Basmati),Basmati,Faq,6,3775.0,33.33,200.0,0.9
+Paddy(Common),Mtu-1001,Local,10,2404.7,15.0,100.0,0.68
+Paddy(Common),Paddy,Non-Faq,9,2396.0,12.89,40.0,0.63
+Maize,Local,Local,6,2475.83,0.0,0.0,0.0
+Firewood,Firewood,Faq,11,428.18,0.0,0.0,0.0

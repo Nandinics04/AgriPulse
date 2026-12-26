@@ -1,0 +1,7 @@
+1. The dataset contains 11,947 records across 26 states and 1,077 markets.
+2. Tomato is the most frequently reported commodity with 391 records.
+3. The selected commodity, Green Chilli, has an average reported modal price of 5,675.13.
+4. For the selected commodity group, Tamil Nadu has the highest average reported modal price (5,942.77), while Gujarat has the lowest (3,064.29).
+5. The difference between these state averages is 2,878.48.
+6. 351 records were flagged as potential price outliers using commodity-variety-grade IQR analysis.
+7. The dataset represents a single-day snapshot. Historical price trends cannot be established.

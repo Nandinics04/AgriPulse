@@ -1,0 +1,6 @@
+,min_price,max_price,modal_price,price_spread,price_spread_pct
+min_price,1.0,0.924,0.98,-0.146,-0.44
+max_price,0.924,1.0,0.981,0.243,-0.088
+modal_price,0.98,0.981,1.0,0.053,-0.265
+price_spread,-0.146,0.243,0.053,1.0,0.888
+price_spread_pct,-0.44,-0.088,-0.265,0.888,1.0

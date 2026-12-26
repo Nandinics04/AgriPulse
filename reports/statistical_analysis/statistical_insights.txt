@@ -1,0 +1,6 @@
+1. Statistical analysis was performed for Brinjal, variety Other, grade Local.
+2. The selected group contains 95 records.
+3. 2 states have at least 10 distinct market observations.
+4. Welch's t-test compared Tamil Nadu and Maharashtra. P-value: 0.6789. Equal mean prices not rejected.
+5. The results are exploratory and depend on sampling and independence assumptions.
+6. The dataset represents a single-day snapshot. Results do not establish causality or historical price trends.

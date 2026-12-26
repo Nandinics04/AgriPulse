@@ -1,0 +1,352 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,price_spread,price_spread_pct,mid_price,modal_mid_difference,group_size,q1,q3,iqr,lower_bound,upper_bound,outlier_evaluated,is_outlier
+Keralam,Kollam,Anchal Market,Cabbage,Cabbage,Medium,2026-12-26,7500.0,7500.0,7500.0,0.0,0.0,7500.0,0.0,18,900.0,1800.0,900.0,-450.0,3150.0,True,True
+Keralam,Kollam,Anchal Market,Carrot,Carrot,Local,2026-12-26,4800.0,4800.0,4800.0,0.0,0.0,4800.0,0.0,15,1400.0,1975.0,575.0,537.5,2837.5,True,True
+Keralam,Kottayam,Kottayam Market,Onion,Onion,Faq,2026-12-26,15700.0,16100.0,15900.0,400.0,2.52,15900.0,0.0,36,1878.5,3450.0,1571.5,-478.75,5807.25,True,True
+Keralam,Kottayam,Kottayam Market,Tomato,Other,Faq,2026-12-26,4500.0,4900.0,4700.0,400.0,8.51,4700.0,0.0,28,1183.3325,2312.5,1129.1675,-510.41875000000005,4006.2512500000003,True,True
+Keralam,Thiruvananthapuram,Neyyatinkara Market,Beetroot,Beetroot,Faq,2026-12-26,7500.0,8000.0,7700.0,500.0,6.49,7750.0,-50.0,20,2500.0,4425.0,1925.0,-387.5,7312.5,True,True
+Keralam,Ernakulam,Perumbavoor Market,Brinjal,Brinjal,Medium,2026-12-26,3500.0,4500.0,4000.0,1000.0,25.0,4000.0,0.0,15,1150.0,2225.0,1075.0,-462.5,3837.5,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Cabbage,Cabbage,Local,2026-12-26,600.0,1000.0,800.0,400.0,50.0,800.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-26,1600.0,2200.0,1900.0,600.0,31.58,1900.0,0.0,157,4000.0,5000.0,1000.0,2500.0,6500.0,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Tender Coconut,Tender Coconut,Local,2026-12-26,20000.0,20000.0,20000.0,0.0,0.0,20000.0,0.0,69,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,6500.0,7000.0,6750.0,500.0,7.41,6750.0,0.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Krishnagiri,Denkanikottai(Uzhavar Sandhai ),Beetroot,Beetroot,Local,2026-12-26,1500.0,2000.0,1750.0,500.0,28.57,1750.0,0.0,138,3650.0,4800.0,1150.0,1925.0,6525.0,True,True
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Banana,Red Banana,Local,2026-12-26,10000.0,11000.0,10500.0,1000.0,9.52,10500.0,0.0,42,7500.0,8500.0,1000.0,6000.0,10000.0,True,True
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Ashgourd,Gouard,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,152,1800.0,2300.0,500.0,1050.0,3050.0,True,True
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Beetroot,Beetroot,Local,2026-12-26,1500.0,2000.0,1750.0,500.0,28.57,1750.0,0.0,138,3650.0,4800.0,1150.0,1925.0,6525.0,True,True
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Cucumbar(Kheera),Cucumbar,Local,2026-12-26,7000.0,9000.0,8000.0,2000.0,25.0,8000.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Drumstick,Drumstick,Local,2026-12-26,1500.0,4000.0,2500.0,2500.0,100.0,2750.0,-250.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Cucumbar(Kheera),Cucumbar,Local,2026-12-26,400.0,1200.0,800.0,800.0,100.0,800.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Salem,Mecheri(Uzhavar Sandhai),Coriander(Leaves),I Sort,Local,2026-12-26,1200.0,1500.0,1350.0,300.0,22.22,1350.0,0.0,153,3650.0,5000.0,1350.0,1625.0,7025.0,True,True
+Tamil Nadu,Thiruppur,Tiruppur (North) (Uzhavar Sandhai ),Ginger(Green),Green Ginger,Local,2026-12-26,13000.0,14000.0,13500.0,1000.0,7.41,13500.0,0.0,136,6500.0,8500.0,2000.0,3500.0,11500.0,True,True
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Tamarind Fruit,Tamarind Fruit,Local,2026-12-26,8000.0,10000.0,9000.0,2000.0,22.22,9000.0,0.0,21,13500.0,15000.0,1500.0,11250.0,17250.0,True,True
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Tamarind Fruit,Tamarind Fruit,Local,2026-12-26,10000.0,12000.0,11000.0,2000.0,18.18,11000.0,0.0,21,13500.0,15000.0,1500.0,11250.0,17250.0,True,True
+Tamil Nadu,Thanjavur,Peravurani(Uzhavar Sandhai),Lemon,Lemon,Local,2026-12-26,17000.0,17000.0,17000.0,0.0,0.0,17000.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Chikoos(Sapota),Sapota,Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,68,3750.0,5000.0,1250.0,1875.0,6875.0,True,True
+Tamil Nadu,Thiruchirappalli,Kknagar(Uzhavar Sandhai ),Apple,American,Local,2026-12-26,30000.0,30000.0,30000.0,0.0,0.0,30000.0,0.0,24,16625.0,20000.0,3375.0,11562.5,25062.5,True,True
+Tamil Nadu,Kannyiakumari,Myladi(Uzhavar Sandhai ),Cabbage,Cabbage,Local,2026-12-26,4000.0,4500.0,4250.0,500.0,11.76,4250.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Telangana,Ranga Reddy,"Saroornagar,Rbz",Potato,Other,Medium,2026-12-26,2000.0,2000.0,2000.0,0.0,0.0,2000.0,0.0,14,950.0,1275.0,325.0,462.5,1762.5,True,True
+Maharashtra,Kolhapur,Kolhapur(Laxmipuri),Wheat,Other,Faq,2026-12-26,3700.0,4700.0,4200.0,1000.0,23.81,4200.0,0.0,27,2758.5,3021.0,262.5,2364.75,3414.75,True,True
+Gujarat,Navsari,Navsari Apmc,Papaya,Papaya,Local,2026-12-26,1250.0,1500.0,1375.0,250.0,18.18,1375.0,0.0,135,3000.0,4000.0,1000.0,1500.0,5500.0,True,True
+Gujarat,Dahod,Dahod(Veg. Market) Apmc,Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,2000.0,2500.0,2200.0,500.0,22.73,2250.0,-50.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Gujarat,Dahod,Dahod(Veg. Market) Apmc,Onion Green,Onion Green,Local,2026-12-26,1500.0,2500.0,2000.0,1000.0,50.0,2000.0,0.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Gujarat,Sabarkantha,Himatnagar(Veg.Market Himatnagar) Apmc,Cabbage,Cabbage,Local,2026-12-26,500.0,1000.0,750.0,500.0,66.67,750.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) Apmc,Cabbage,Cabbage,Local,2026-12-26,350.0,1000.0,750.0,650.0,86.67,675.0,75.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Gujarat,Junagarh,Bhesan Apmc,Cotton,Other,Faq,2026-12-26,6000.0,10000.0,9000.0,4000.0,44.44,8000.0,1000.0,14,9450.0,9628.75,178.75,9181.875,9896.875,True,True
+Andhra Pradesh,Bapatla,Bapatla Apmc,Paddy(Common),Paddy,Local,2026-12-26,2600.0,3000.0,2800.0,400.0,14.29,2800.0,0.0,20,2400.0,2478.25,78.25,2282.625,2595.625,True,True
+Andhra Pradesh,Tirupathi,Naidupet Apmc,Paddy(Common),Mtu-1001,Local,2026-12-26,2050.0,2150.0,2100.0,100.0,4.76,2100.0,0.0,10,2441.0,2445.0,4.0,2435.0,2451.0,True,True
+Maharashtra,Parbhani,Apmc Pathari,Bajra(Pearl Millet/Cumbu),Other,Faq,2026-12-26,3300.0,3600.0,3300.0,300.0,9.09,3450.0,-150.0,10,2543.19,2770.625,227.43499999999995,2202.0375000000004,3111.7775,True,True
+Andhra Pradesh,Ananthapuramu,Urvakonda Apmc,Bengal Gram(Gram)(Whole),Other,Local,2026-12-26,6700.0,7600.0,7400.0,900.0,12.16,7150.0,250.0,11,6532.5,6790.0,257.5,6146.25,7176.25,True,True
+Uttar Pradesh,Varanasi,Varanasi Apmc,Red Gram/Arhar/Tur(Whole),Other,Faq,2026-12-26,15161.1,15169.7,15164.96,8.6,0.06,15165.4,-0.44,29,8800.0,9450.0,650.0,7825.0,10425.0,True,True
+Chattisgarh,Durg,Durg Apmc,Spinach,Spinach,Local,2026-12-26,2000.0,2200.0,2200.0,200.0,9.09,2100.0,100.0,11,800.0,1250.0,450.0,125.0,1925.0,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Banana,Poovan,Local,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,12,4475.0,4812.5,337.5,3968.75,5318.75,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,114,1750.0,2250.0,500.0,1000.0,3000.0,True,True
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Tamarind Fruit,Tamarind Fruit,Local,2026-12-26,10000.0,11000.0,10500.0,1000.0,9.52,10500.0,0.0,21,13500.0,15000.0,1500.0,11250.0,17250.0,True,True
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Garlic,Garlic,Local,2026-12-26,30000.0,35000.0,32500.0,5000.0,15.38,32500.0,0.0,81,19500.0,24500.0,5000.0,12000.0,32000.0,True,True
+Uttar Pradesh,Saharanpur,Chhutmalpur Apmc,Turnip,Turnip,Local,2026-12-26,500.0,650.0,550.0,150.0,27.27,575.0,-25.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Tamil Nadu,Virudhunagar,Kariyapatti(Uzhavar Sandhai ),Drumstick,Drumstick,Local,2026-12-26,17000.0,18000.0,17500.0,1000.0,5.71,17500.0,0.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Madhya Pradesh,Morena,Banmorkalan Apmc,Paddy(Common),Paddy,Faq,2026-12-26,4700.0,4700.0,4700.0,0.0,0.0,4700.0,0.0,36,2351.75,2850.0,498.25,1604.375,3597.375,True,True
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Yam(Ratalu),Yam (Ratalu),Local,2026-12-26,9000.0,10000.0,9500.0,1000.0,10.53,9500.0,0.0,86,4425.0,6250.0,1825.0,1687.5,8987.5,True,True
+Tamil Nadu,Nagapattinam,Vedaranyam(Uzhavar Sandhai),Drumstick,Drumstick,Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Tamil Nadu,Chengalpet,Guduvancheri(Uzhavar Sandhai ),Amla(Nelli Kai),Amla,Local,2026-12-26,11000.0,12000.0,11500.0,1000.0,8.7,11500.0,0.0,75,5625.0,7500.0,1875.0,2812.5,10312.5,True,True
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Coconut,Coconut,Local,2026-12-26,2000.0,3000.0,2500.0,1000.0,40.0,2500.0,0.0,169,5000.0,6000.0,1000.0,3500.0,7500.0,True,True
+Madhya Pradesh,Raisen,Udaipura Apmc,Paddy(Common),Paddy,Faq,2026-12-26,4790.0,4810.0,4810.0,20.0,0.42,4800.0,10.0,36,2351.75,2850.0,498.25,1604.375,3597.375,True,True
+Madhya Pradesh,Khargone,Bhikangaon Apmc,Soyabean,Soyabeen,Faq,2026-12-26,6795.0,7680.0,7680.0,885.0,11.52,7237.5,442.5,15,7127.5,7338.0,210.5,6811.75,7653.75,True,True
+Andhra Pradesh,Tirupathi,B.N.Kandriga Apmc,Paddy(Common),Paddy,Local,2026-12-26,2000.0,2000.0,2000.0,0.0,0.0,2000.0,0.0,20,2400.0,2478.25,78.25,2282.625,2595.625,True,True
+Uttar Pradesh,Hardoi,Hardoi Apmc,Paddy(Common),Common,Faq,2026-12-26,2950.0,2950.0,2950.0,0.0,0.0,2950.0,0.0,31,2127.8050000000003,2450.0,322.1949999999997,1644.5125000000007,2933.2924999999996,True,True
+Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-26,7000.0,7500.0,7250.0,500.0,6.9,7250.0,0.0,154,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Tender Coconut,Tender Coconut,Local,2026-12-26,6000.0,6500.0,6250.0,500.0,8.0,6250.0,0.0,69,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-26,7000.0,7500.0,7250.0,500.0,6.9,7250.0,0.0,154,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Ginger(Green),Green Ginger,Local,2026-12-26,15000.0,18000.0,16500.0,3000.0,18.18,16500.0,0.0,136,6500.0,8500.0,2000.0,3500.0,11500.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Banana,Besrai,Local,2026-12-26,4000.0,15000.0,9500.0,11000.0,115.79,9500.0,0.0,73,3750.0,5500.0,1750.0,1125.0,8125.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Drumstick,Drumstick,Local,2026-12-26,5000.0,5000.0,5000.0,0.0,0.0,5000.0,0.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Cauliflower,Other,Faq,2026-12-26,20000.0,30000.0,25000.0,10000.0,40.0,25000.0,0.0,14,1375.0,3675.0,2300.0,-2075.0,7125.0,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Ginger(Green),Other,Faq,2026-12-26,12000.0,20000.0,15000.0,8000.0,53.33,16000.0,-1000.0,15,5625.0,8150.0,2525.0,1837.5,11937.5,True,True
+Punjab,Jalandhar,Bhogpur Apmc,Turnip,Turnip,Local,2026-12-26,1400.0,1400.0,1400.0,0.0,0.0,1400.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Odisha,Boudh,Boudh Apmc,Cabbage,Other,Local,2026-12-26,3000.0,4000.0,3500.0,1000.0,28.57,3500.0,0.0,24,607.5,1550.0,942.5,-806.25,2963.75,True,True
+Odisha,Boudh,Boudh Apmc,Cauliflower,Other,Local,2026-12-26,4000.0,5000.0,4500.0,1000.0,22.22,4500.0,0.0,23,950.0,1775.0,825.0,-287.5,3012.5,True,True
+Himachal Pradesh,Kangra,Smy Jaisinghpur,Bottle Gourd,Bottle Gourd,Faq,2026-12-26,3800.0,4200.0,4000.0,400.0,10.0,4000.0,0.0,29,1200.0,2250.0,1050.0,-375.0,3825.0,True,True
+Tamil Nadu,Erode,Sathiyamagalam(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,6000.0,6400.0,6200.0,400.0,6.45,6200.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Bhindi(Ladies Finger),Bhindi,Local,2026-12-26,8000.0,8000.0,8000.0,0.0,0.0,8000.0,0.0,188,2750.0,3762.5,1012.5,1231.25,5281.25,True,True
+Himachal Pradesh,Una,Pmy Una,Cabbage,Cabbage,Local,2026-12-26,900.0,1000.0,950.0,100.0,10.53,950.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Madhya Pradesh,Datia,Bhander Apmc,Paddy(Common),Paddy,Faq,2026-12-26,4800.0,4800.0,4800.0,0.0,0.0,4800.0,0.0,36,2351.75,2850.0,498.25,1604.375,3597.375,True,True
+Madhya Pradesh,Gwalior,Dabra Apmc,Paddy(Common),Paddy,Faq,2026-12-26,4500.0,5170.0,4700.0,670.0,14.26,4835.0,-135.0,36,2351.75,2850.0,498.25,1604.375,3597.375,True,True
+Karnataka,Mandya,Pandavapura Apmc,Tender Coconut,Tender Coconut,Local,2026-12-26,22000.0,24000.0,23000.0,2000.0,8.7,23000.0,0.0,69,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-26,3500.0,4000.0,3750.0,500.0,13.33,3750.0,0.0,76,6000.0,7312.5,1312.5,4031.25,9281.25,True,True
+Punjab,Tarntaran,Patti Apmc,Potato,Potato,Local,2026-12-26,0.01,0.01,0.01,0.0,0.0,0.01,0.0,17,850.0,1200.0,350.0,325.0,1725.0,True,True
+Keralam,Ernakulam,Aluva Market,Tomato,Tomato,Faq,2026-12-26,3000.0,5000.0,4000.0,2000.0,50.0,4000.0,0.0,38,1800.0,2575.0,775.0,637.5,3737.5,True,True
+Keralam,Ernakulam,Thrippunithura Market,Carrot,Carrot,Medium,2026-12-26,6000.0,7000.0,6200.0,1000.0,16.13,6500.0,-300.0,16,1375.0,2512.5,1137.5,-331.25,4218.75,True,True
+Keralam,Ernakulam,Thrippunithura Market,Potato,Potato,Medium,2026-12-26,6000.0,6500.0,6200.0,500.0,8.06,6250.0,-50.0,15,925.0,2125.0,1200.0,-875.0,3925.0,True,True
+Haryana,Kurukshetra,Shahabad Apmc,Garlic,Garlic,Local,2026-12-26,8000.0,16000.0,11000.0,8000.0,72.73,12000.0,-1000.0,81,19500.0,24500.0,5000.0,12000.0,32000.0,True,True
+Haryana,Kurukshetra,Ladwa Apmc,Cucumbar(Kheera),Cucumbar,Medium,2026-12-26,4000.0,4500.0,4500.0,500.0,11.11,4250.0,250.0,14,2000.0,2500.0,500.0,1250.0,3250.0,True,True
+Keralam,Kollam,Anchal Market,Cauliflower,Cauliflower,Medium,2026-12-26,7200.0,7200.0,7200.0,0.0,0.0,7200.0,0.0,21,1200.0,2400.0,1200.0,-600.0,4200.0,True,True
+Rajasthan,Jhalawar,Iklera Apmc,Bengal Gram(Gram)(Whole),Other,Local,2026-12-26,5500.0,6500.0,6000.0,1000.0,16.67,6000.0,0.0,11,6532.5,6790.0,257.5,6146.25,7176.25,True,True
+Keralam,Kottayam,Athirampuzha Market,Cauliflower,Cauliflower,Faq,2026-12-26,5000.0,5200.0,5100.0,200.0,3.92,5100.0,0.0,34,1200.0,2700.0,1500.0,-1050.0,4950.0,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Beans,Beans (Whole),Local,2026-12-26,1000.0,1800.0,1400.0,800.0,57.14,1400.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Beetroot,Beetroot,Local,2026-12-26,1200.0,1800.0,1500.0,600.0,40.0,1500.0,0.0,138,3650.0,4800.0,1150.0,1925.0,6525.0,True,True
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),Beans,Beans (Whole),Local,2026-12-26,7000.0,8000.0,7500.0,1000.0,13.33,7500.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Apple,American,Local,2026-12-26,10000.0,12000.0,11000.0,2000.0,18.18,11000.0,0.0,24,16625.0,20000.0,3375.0,11562.5,25062.5,True,True
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Cucumbar(Kheera),Cucumbar,Local,2026-12-26,9000.0,10000.0,9500.0,1000.0,10.53,9500.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Cucumbar(Kheera),Cucumbar,Local,2026-12-26,8000.0,9000.0,8500.0,1000.0,11.76,8500.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Gujarat,Rajkot,Jasdan Apmc,Soyabean,Soyabeen,Faq,2026-12-26,5500.0,7150.0,6500.0,1650.0,25.38,6325.0,175.0,15,7127.5,7338.0,210.5,6811.75,7653.75,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Lemon,Lemon,Local,2026-12-26,1500.0,3500.0,2500.0,2000.0,80.0,2500.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Tamil Nadu,Tirunelveli,Palayamkottai(Uzhavar Sandhai ),Cluster Beans,Cluster Beans,Local,2026-12-26,2000.0,2200.0,2100.0,200.0,9.52,2100.0,0.0,161,3250.0,4000.0,750.0,2125.0,5125.0,True,True
+Tamil Nadu,Tirunelveli,Palayamkottai(Uzhavar Sandhai ),Amla(Nelli Kai),Amla,Local,2026-12-26,2500.0,3000.0,2750.0,500.0,18.18,2750.0,0.0,75,5625.0,7500.0,1875.0,2812.5,10312.5,True,True
+Tamil Nadu,Thanjavur,Pattukottai(Uzhavar Sandhai ),Onion Green,Onion Green,Local,2026-12-26,15000.0,15000.0,15000.0,0.0,0.0,15000.0,0.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Tamil Nadu,Virudhunagar,Sathur(Uzhavar Sandhai ),Beans,Beans (Whole),Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Maharashtra,Chattrapati Sambhajinagar,Apmc Chattrapati Sambhajinagar,Tomato,Other,Local,2026-12-26,400.0,1000.0,700.0,600.0,85.71,700.0,0.0,59,1490.0,2000.0,510.0,725.0,2765.0,True,True
+Tamil Nadu,Villupuram,Tindivanam Rm,Rose(Local),Rose (Local),Local,2026-12-26,22500.0,22500.0,22500.0,0.0,0.0,22500.0,0.0,31,11000.0,15000.0,4000.0,5000.0,21000.0,True,True
+Tamil Nadu,Thiruppur,Udumalpettai Rm,Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Vellore,Vellore Rm,Bitter Gourd,Bitter Gourd,Local,2026-12-26,2000.0,2500.0,2250.0,500.0,22.22,2250.0,0.0,114,4250.0,5500.0,1250.0,2375.0,7375.0,True,True
+Tamil Nadu,Vellore,Vellore Rm,Knool Khol,Knool Khol,Local,2026-12-26,1500.0,2000.0,1750.0,500.0,28.57,1750.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Gujarat,Dahod,Dahod(Veg. Market) Apmc,Drumstick,Drumstick,Local,2026-12-26,4000.0,5000.0,4500.0,1000.0,22.22,4500.0,0.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Gujarat,Amreli,Damnagar Apmc,Lemon,Lemon,Local,2026-12-26,3500.0,3500.0,3500.0,0.0,0.0,3500.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Gujarat,Rajkot,Gondal(Veg.Market Gondal) Apmc,Cabbage,Cabbage,Local,2026-12-26,200.0,500.0,350.0,300.0,85.71,350.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Keralam,Thiruvananthapuram,Attingal Market,Carrot,Other,Local,2026-12-26,6500.0,7500.0,7000.0,1000.0,14.29,7000.0,0.0,24,1475.0,2500.0,1025.0,-62.5,4037.5,True,True
+Keralam,Thirssur,Chavakkad Market,Ginger(Green),Green Ginger,Faq,2026-12-26,10000.0,14000.0,14000.0,4000.0,28.57,12000.0,2000.0,21,5250.0,8000.0,2750.0,1125.0,12125.0,True,True
+Uttarakhand,Haridwar,Roorkee Apmc,Bitter Gourd,Other,Local,2026-12-26,800.0,1200.0,1000.0,400.0,40.0,1000.0,0.0,76,4187.5,5312.5,1125.0,2500.0,7000.0,True,True
+Assam,Darrang,Besimari Apmc,Cabbage,Cabbage,Local,2026-12-26,300.0,500.0,400.0,200.0,50.0,400.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Maharashtra,Satara,Apmc Karad,Bitter Gourd,Other,Local,2026-12-26,1800.0,2200.0,2200.0,400.0,18.18,2000.0,200.0,76,4187.5,5312.5,1125.0,2500.0,7000.0,True,True
+Maharashtra,Solapur,Apmc Mangal Wedha,Bhindi(Ladies Finger),Other,Local,2026-12-26,7000.0,9000.0,9000.0,2000.0,22.22,8000.0,1000.0,20,3262.5,4687.5,1425.0,1125.0,6825.0,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Onion Green,Onion Green,Local,2026-12-26,14900.0,16000.0,15450.0,1100.0,7.12,15450.0,0.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),Brinjal,Other,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,95,2050.0,3325.0,1275.0,137.5,5237.5,True,True
+Gujarat,Mehsana,Kadi Apmc,Paddy(Common),Paddy,Local,2026-12-26,1900.0,3215.0,2900.0,1315.0,45.34,2557.5,342.5,20,2400.0,2478.25,78.25,2282.625,2595.625,True,True
+Tamil Nadu,Tiruvarur,Tiruvarur(Uzhavar Sandhai ),Banana - Green,Banana - Green,Local,2026-12-26,5800.0,5800.0,5800.0,0.0,0.0,5800.0,0.0,167,2750.0,3950.0,1200.0,950.0,5750.0,True,True
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Coriander(Leaves),I Sort,Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,153,3650.0,5000.0,1350.0,1625.0,7025.0,True,True
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Turnip,Turnip,Local,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Lemon,Lemon,Local,2026-12-26,20000.0,20000.0,20000.0,0.0,0.0,20000.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Uttar Pradesh,Mathura,Mathura Apmc,Lemon,Other,Faq,2026-12-26,8000.0,8000.0,8000.0,0.0,0.0,8000.0,0.0,13,4000.0,5500.0,1500.0,1750.0,7750.0,True,True
+Tamil Nadu,Pudukkottai,Ponnamaravathi(Uzhavar Sandhai),Brinjal,Round,Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Karnataka,Raichur,Devadurga Apmc,Paddy(Common),Paddy,Faq,2026-12-26,4810.0,4860.0,4835.0,50.0,1.03,4835.0,0.0,36,2351.75,2850.0,498.25,1604.375,3597.375,True,True
+Keralam,Palakad,Koduvayoor Market,Carrot,Carrot,Medium,2026-12-26,4500.0,4900.0,4700.0,400.0,8.51,4700.0,0.0,16,1375.0,2512.5,1137.5,-331.25,4218.75,True,True
+Keralam,Palakad,Koduvayoor Market,Green Chilli,Green Chilly,Medium,2026-12-26,6500.0,6900.0,6700.0,400.0,5.97,6700.0,0.0,15,2425.0,4075.0,1650.0,-50.0,6550.0,True,True
+Tamil Nadu,Ramanathapuram,Kamuthi(Uzhavar Sandhai ),Cluster Beans,Cluster Beans,Local,2026-12-26,5000.0,5500.0,5250.0,500.0,9.52,5250.0,0.0,161,3250.0,4000.0,750.0,2125.0,5125.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Chow Chow,Chow Chow,Local,2026-12-26,4500.0,5000.0,4750.0,500.0,10.53,4750.0,0.0,126,2400.0,3100.0,700.0,1350.0,4150.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,6500.0,7000.0,6750.0,500.0,7.41,6750.0,0.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Pudukkottai,Alangudi(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,5000.0,7000.0,6000.0,2000.0,33.33,6000.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Coconut,Coconut,Local,2026-12-26,2500.0,2500.0,2500.0,0.0,0.0,2500.0,0.0,169,5000.0,6000.0,1000.0,3500.0,7500.0,True,True
+Tripura,Sepahijala,Melaghar Apmc,Brinjal,Brinjal,Local,2026-12-26,5800.0,6200.0,6000.0,400.0,6.67,6000.0,0.0,31,1325.0,2850.0,1525.0,-962.5,5137.5,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Bitter Gourd,Other,Faq,2026-12-26,8000.0,14000.0,10000.0,6000.0,60.0,11000.0,-1000.0,13,4700.0,5600.0,900.0,3350.0,6950.0,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Brinjal,Other,Faq,2026-12-26,8000.0,14000.0,10000.0,6000.0,60.0,11000.0,-1000.0,17,1600.0,4250.0,2650.0,-2375.0,8225.0,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Green Chilli,Other,Faq,2026-12-26,40000.0,50000.0,45000.0,10000.0,22.22,45000.0,0.0,14,2230.3575,5275.0,3044.6425,-2336.60625,9841.963749999999,True,True
+Gujarat,Bhavnagar,Mahuva(Station Road) Apmc,Bengal Gram(Gram)(Whole),Other,Faq,2026-12-26,4005.0,4005.0,4005.0,0.0,0.0,4005.0,0.0,16,6836.5,7325.25,488.75,6103.375,8058.375,True,True
+Haryana,Jind,Narwana Apmc,Pomegranate,Pomogranate,Local,2026-12-26,6000.0,12000.0,9000.0,6000.0,66.67,9000.0,0.0,33,14500.0,17500.0,3000.0,10000.0,22000.0,True,True
+Punjab,Jalandhar,Shahkot Apmc,Raddish,Raddish,Local,2026-12-26,500.0,500.0,500.0,0.0,0.0,500.0,0.0,175,2200.0,3250.0,1050.0,625.0,4825.0,True,True
+Odisha,Boudh,Boudh Apmc,Bhindi(Ladies Finger),Other,Local,2026-12-26,6500.0,7500.0,7000.0,1000.0,14.29,7000.0,0.0,20,3262.5,4687.5,1425.0,1125.0,6825.0,True,True
+Keralam,Alappuzha,Chengannur Market,Tomato,Tomato,Faq,2026-12-26,3800.0,4100.0,4000.0,300.0,7.5,3950.0,50.0,38,1800.0,2575.0,775.0,637.5,3737.5,True,True
+Keralam,Alappuzha,Kayamkulam Market,Potato,Other,Faq,2026-12-26,3100.0,3300.0,3200.0,200.0,6.25,3200.0,0.0,32,700.0,1350.0,650.0,-275.0,2325.0,True,True
+Gujarat,Dahod,Dahod Apmc,Green Peas,Green Peas,Local,2026-12-26,3000.0,3500.0,3400.0,500.0,14.71,3250.0,150.0,61,5500.0,6750.0,1250.0,3625.0,8625.0,True,True
+Odisha,Bolangir,Tusura Apmc,Potato,Other,Medium,2026-12-26,1600.0,2000.0,1800.0,400.0,22.22,1800.0,0.0,14,950.0,1275.0,325.0,462.5,1762.5,True,True
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Tapioca,Tapioca,Local,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,89,3000.0,3800.0,800.0,1800.0,5000.0,True,True
+Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),Bitter Gourd,Other,Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,76,4187.5,5312.5,1125.0,2500.0,7000.0,True,True
+Tamil Nadu,The Nilgiris,Coonoor(Uzhavar Sandhai ),Green Peas,Green Peas,Local,2026-12-26,10000.0,11000.0,10500.0,1000.0,9.52,10500.0,0.0,61,5500.0,6750.0,1250.0,3625.0,8625.0,True,True
+Punjab,Tarntaran,Patti Apmc,Green Chilli,Other,Local,2026-12-26,0.01,0.01,0.01,0.0,0.0,0.01,0.0,20,2641.25,4000.0,1358.75,603.125,6038.125,True,True
+Keralam,Ernakulam,Thrippunithura Market,Bottle Gourd,Bottle Gourd,Medium,2026-12-26,5500.0,6000.0,5700.0,500.0,8.77,5750.0,-50.0,15,1150.0,2225.0,1075.0,-462.5,3837.5,True,True
+Keralam,Ernakulam,Thrippunithura Market,Green Chilli,Green Chilly,Medium,2026-12-26,6500.0,10000.0,7000.0,3500.0,50.0,8250.0,-1250.0,15,2425.0,4075.0,1650.0,-50.0,6550.0,True,True
+Keralam,Ernakulam,Thrippunithura Market,Tomato,Tomato,Medium,2026-12-26,4500.0,5000.0,4700.0,500.0,10.64,4750.0,-50.0,16,1412.5,2537.5,1125.0,-275.0,4225.0,True,True
+Keralam,Kollam,Kollam Market,Ginger(Green),Other,Local,2026-12-26,10500.0,11000.0,10800.0,500.0,4.63,10750.0,50.0,14,4000.0,6612.5,2612.5,81.25,10531.25,True,True
+Keralam,Kollam,Anchal Market,Bhindi(Ladies Finger),Bhindi,Local,2026-12-26,5400.0,5400.0,5400.0,0.0,0.0,5400.0,0.0,188,2750.0,3762.5,1012.5,1231.25,5281.25,True,True
+Keralam,Kollam,Anchal Market,Bitter Gourd,Bitter Gourd,Local,2026-12-26,8300.0,8300.0,8300.0,0.0,0.0,8300.0,0.0,114,4250.0,5500.0,1250.0,2375.0,7375.0,True,True
+Keralam,Kollam,Anchal Market,Tomato,Tomato,Local,2026-12-26,4600.0,4600.0,4600.0,0.0,0.0,4600.0,0.0,22,1000.0,1975.0,975.0,-462.5,3437.5,True,True
+Rajasthan,Hanumangarh,Sangriya Apmc,Potato,Potato,Local,2026-12-26,1800.0,2900.0,2300.0,1100.0,47.83,2350.0,-50.0,17,850.0,1200.0,350.0,325.0,1725.0,True,True
+Keralam,Kottayam,Kottayam Market,Tomato,Tomato,Faq,2026-12-26,5500.0,5900.0,5700.0,400.0,7.02,5700.0,0.0,38,1800.0,2575.0,775.0,637.5,3737.5,True,True
+Tamil Nadu,Kallakurichi,Ulundurpet Rm,Green Avare(W),Green Avare (W),Local,2026-12-26,6000.0,14000.0,10000.0,8000.0,80.0,10000.0,0.0,106,4425.0,6500.0,2075.0,1312.5,9612.5,True,True
+Rajasthan,Baran,Atru Apmc,Bengal Gram(Gram)(Whole),Other,Local,2026-12-26,4950.0,6770.0,5860.0,1820.0,31.06,5860.0,0.0,11,6532.5,6790.0,257.5,6146.25,7176.25,True,True
+Tamil Nadu,Krishnagiri,Denkanikottai(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,1200.0,1500.0,1350.0,300.0,22.22,1350.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-26,5400.0,6000.0,5700.0,600.0,10.53,5700.0,0.0,168,2150.0,3500.0,1350.0,125.0,5525.0,True,True
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Pineapple,Pine Apple,Local,2026-12-26,10000.0,12000.0,11000.0,2000.0,18.18,11000.0,0.0,14,5500.0,7375.0,1875.0,2687.5,10187.5,True,True
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Banana,Red Banana,Local,2026-12-26,3500.0,4000.0,3750.0,500.0,13.33,3750.0,0.0,42,7500.0,8500.0,1000.0,6000.0,10000.0,True,True
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Red Gram/Arhar/Tur(Whole),Arhar (Whole),Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,21,5350.0,6000.0,650.0,4375.0,6975.0,True,True
+Maharashtra,Amarawati,Varud(Rajura Bazar),Soyabean,Yellow,Faq,2026-12-26,6700.0,7390.0,6985.0,690.0,9.88,7045.0,-60.0,22,7201.5,7345.0,143.5,6986.25,7560.25,True,True
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Thondekai,Thondekai,Local,2026-12-26,7000.0,8000.0,7500.0,1000.0,13.33,7500.0,0.0,96,3750.0,4850.0,1100.0,2100.0,6500.0,True,True
+Tamil Nadu,Thanjavur,Pattukottai(Uzhavar Sandhai ),Ginger(Green),Green Ginger,Local,2026-12-26,12000.0,18000.0,15000.0,6000.0,40.0,15000.0,0.0,136,6500.0,8500.0,2000.0,3500.0,11500.0,True,True
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Papaya,Papaya,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,135,3000.0,4000.0,1000.0,1500.0,5500.0,True,True
+Tamil Nadu,Thiruchirappalli,Kknagar(Uzhavar Sandhai ),Tamarind Fruit,Tamarind Fruit,Local,2026-12-26,18000.0,18000.0,18000.0,0.0,0.0,18000.0,0.0,21,13500.0,15000.0,1500.0,11250.0,17250.0,True,True
+Tamil Nadu,Virudhunagar,Rajapalayam(Uzhavar Sandhai ),Turnip,Turnip,Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Tamil Nadu,Virudhunagar,Thalavaipuram(Uzhavar Sandhai ),Soyabean,Local,Local,2026-12-26,10000.0,12000.0,11000.0,2000.0,18.18,11000.0,0.0,10,8500.0,9000.0,500.0,7750.0,9750.0,True,True
+Tamil Nadu,Chengalpet,Nanganallur(Uzhavar Sandhai ),Beans,Beans (Whole),Local,2026-12-26,8000.0,8000.0,8000.0,0.0,0.0,8000.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Tamil Nadu,Chengalpet,Pallavaram(Uzhavar Sandhai ),Red Gram/Arhar/Tur(Whole),Arhar (Whole),Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,21,5350.0,6000.0,650.0,4375.0,6975.0,True,True
+Tamil Nadu,Kannyiakumari,Myladi(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,114,1750.0,2250.0,500.0,1000.0,3000.0,True,True
+Keralam,Malappuram,Parappanangadi Market,Bitter Gourd,Other,Faq,2026-12-26,3200.0,3400.0,3300.0,200.0,6.06,3300.0,0.0,13,4700.0,5600.0,900.0,3350.0,6950.0,True,True
+Andhra Pradesh,West Godavari,Penugonda Apmc,Paddy(Common),Mtu-1001,Local,2026-12-26,2450.0,2500.0,2460.0,50.0,2.03,2475.0,-15.0,10,2441.0,2445.0,4.0,2435.0,2451.0,True,True
+Tamil Nadu,Vellore,Vellore Rm,Red Gram/Arhar/Tur(Whole),Arhar (Whole),Local,2026-12-26,4000.0,4500.0,4250.0,500.0,11.76,4250.0,0.0,21,5350.0,6000.0,650.0,4375.0,6975.0,True,True
+Gujarat,Bhavnagar,Taleja Apmc,"Sesamum(Sesame,Gingelly,Til)",White,Faq,2026-12-26,12075.0,12075.0,12075.0,0.0,0.0,12075.0,0.0,10,13162.5,13884.5,722.0,12079.5,14967.5,True,True
+Gujarat,Bhavnagar,Taleja Apmc,Red Gram/Arhar/Tur(Whole),Other,Faq,2026-12-26,5500.0,9225.0,7365.0,3725.0,50.58,7362.5,2.5,29,8800.0,9450.0,650.0,7825.0,10425.0,True,True
+Andhra Pradesh,Tirupathi,Nagalapuram Apmc,Paddy(Common),Paddy,Local,2026-12-26,2000.0,2000.0,2000.0,0.0,0.0,2000.0,0.0,20,2400.0,2478.25,78.25,2282.625,2595.625,True,True
+Keralam,Thiruvananthapuram,Attingal Market,Tomato,Other,Local,2026-12-26,4500.0,5500.0,5000.0,1000.0,20.0,5000.0,0.0,59,1490.0,2000.0,510.0,725.0,2765.0,True,True
+Keralam,Thirssur,Chavakkad Market,Green Chilli,Green Chilly,Faq,2026-12-26,8000.0,10000.0,10000.0,2000.0,20.0,9000.0,1000.0,43,2875.0,5350.0,2475.0,-837.5,9062.5,True,True
+Maharashtra,Raigad,Apmc Panvel,Cucumbar(Kheera),Other,Local,2026-12-26,4000.0,5000.0,4500.0,1000.0,22.22,4500.0,0.0,18,2000.0,2875.0,875.0,687.5,4187.5,True,True
+Assam,Darrang,Balugaon Apmc,Cabbage,Cabbage,Local,2026-12-26,300.0,500.0,400.0,200.0,50.0,400.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Maharashtra,Solapur,Apmc Mangal Wedha,Cucumbar(Kheera),Other,Local,2026-12-26,2000.0,6500.0,4500.0,4500.0,100.0,4250.0,250.0,18,2000.0,2875.0,875.0,687.5,4187.5,True,True
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-26,5500.0,6000.0,5750.0,500.0,8.7,5750.0,0.0,168,2150.0,3500.0,1350.0,125.0,5525.0,True,True
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Drumstick,Drumstick,Local,2026-12-26,17000.0,18000.0,17500.0,1000.0,5.71,17500.0,0.0,136,10500.0,13125.0,2625.0,6562.5,17062.5,True,True
+Uttar Pradesh,Fatehpur,Bindki Apmc,Paddy(Common),Common,Faq,2026-12-26,3550.0,3650.0,3585.72,100.0,2.79,3600.0,-14.28,31,2127.8050000000003,2450.0,322.1949999999997,1644.5125000000007,2933.2924999999996,True,True
+Tamil Nadu,Virudhunagar,Kariyapatti(Uzhavar Sandhai ),Carrot,Pusakesar,Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,132,4400.0,5712.5,1312.5,2431.25,7681.25,True,True
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Pomegranate,Pomogranate,Local,2026-12-26,24000.0,24000.0,24000.0,0.0,0.0,24000.0,0.0,33,14500.0,17500.0,3000.0,10000.0,22000.0,True,True
+Tamil Nadu,Nagapattinam,Vedaranyam(Uzhavar Sandhai),Tomato,Deshi,Local,2026-12-26,3500.0,3500.0,3500.0,0.0,0.0,3500.0,0.0,114,1750.0,2250.0,500.0,1000.0,3000.0,True,True
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Onion Green,Onion Green,Local,2026-12-26,14000.0,15000.0,14500.0,1000.0,6.9,14500.0,0.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Mushroom,Mushroom,Local,2026-12-26,14000.0,15000.0,14500.0,1000.0,6.9,14500.0,0.0,28,21000.0,25250.0,4250.0,14625.0,31625.0,True,True
+Madhya Pradesh,Badwani,Sendhwa(F&V) Apmc,Cucumbar(Kheera),Cucumbar,Medium,2026-12-26,600.0,900.0,700.0,300.0,42.86,750.0,-50.0,14,2000.0,2500.0,500.0,1250.0,3250.0,True,True
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Marigold(Calcutta),Marigold(Calcutta),Local,2026-12-26,30000.0,30000.0,30000.0,0.0,0.0,30000.0,0.0,26,7812.5,15000.0,7187.5,-2968.75,25781.25,True,True
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Rose(Local),Rose (Local),Local,2026-12-26,30000.0,30000.0,30000.0,0.0,0.0,30000.0,0.0,31,11000.0,15000.0,4000.0,5000.0,21000.0,True,True
+Telangana,Hyderabad,Bowenpally Apmc,Bhindi(Ladies Finger),Other,Faq,2026-12-26,600.0,4000.0,3000.0,3400.0,113.33,2300.0,700.0,12,3725.0,4137.5,412.5,3106.25,4756.25,True,True
+Madhya Pradesh,Dhar,Rajgarh Apmc,Cotton,Without Ginned Cotton,Faq,2026-12-26,11320.0,11570.0,11570.0,250.0,2.16,11445.0,125.0,19,9200.0,9465.0,265.0,8802.5,9862.5,True,True
+Keralam,Palakad,Palakkad Market,Black Gram(Urd Beans)(Whole),Black Gram (Whole),Faq,2026-12-26,12000.0,14000.0,13100.0,2000.0,15.27,13000.0,100.0,10,8612.5,9560.25,947.75,7190.875,10981.875,True,True
+Tamil Nadu,Pudukkottai,Viralimalai(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Ramanathapuram,Kamuthi(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,6000.0,6500.0,6250.0,500.0,8.0,6250.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,6000.0,6500.0,6250.0,500.0,8.0,6250.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),Chow Chow,Chow Chow,Local,2026-12-26,4000.0,4500.0,4250.0,500.0,11.76,4250.0,0.0,126,2400.0,3100.0,700.0,1350.0,4150.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Papaya,Papaya,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,135,3000.0,4000.0,1000.0,1500.0,5500.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,6500.0,6500.0,6500.0,0.0,0.0,6500.0,0.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tripura,Sepahijala,Melaghar Apmc,Cauliflower,Cauliflower,Local,2026-12-26,4800.0,5200.0,5000.0,400.0,8.0,5000.0,0.0,32,1075.0,2050.0,975.0,-387.5,3512.5,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Bhindi(Ladies Finger),Other,Faq,2026-12-26,4000.0,8000.0,6000.0,4000.0,66.67,6000.0,0.0,12,3725.0,4137.5,412.5,3106.25,4756.25,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Pumpkin,Other,Faq,2026-12-26,4000.0,8000.0,6000.0,4000.0,66.67,6000.0,0.0,12,1675.0,2500.0,825.0,437.5,3737.5,True,True
+Punjab,Ludhiana,Doraha Apmc,Lemon,Lemon,Local,2026-12-26,2000.0,4000.0,3000.0,2000.0,66.67,3000.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Andhra Pradesh,West Godavari,Undi Apmc,Paddy(Common),Mtu-1001,Local,2026-12-26,2369.0,2369.0,2369.0,0.0,0.0,2369.0,0.0,10,2441.0,2445.0,4.0,2435.0,2451.0,True,True
+Tamil Nadu,Erode,Sathiyamagalam(Uzhavar Sandhai ),Turnip,Turnip,Local,2026-12-26,6000.0,6400.0,6200.0,400.0,6.45,6200.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Tamil Nadu,Namakkal,Tiruchengode Rm,Cucumbar(Kheera),Cucumbar,Local,2026-12-26,8000.0,9000.0,8500.0,1000.0,11.76,8500.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Odisha,Cuttack,Athagarh Apmc,Green Chilli,Other,Local,2026-12-26,7000.0,10000.0,8000.0,3000.0,37.5,8500.0,-500.0,20,2641.25,4000.0,1358.75,603.125,6038.125,True,True
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Banana,Red Banana,Local,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,42,7500.0,8500.0,1000.0,6000.0,10000.0,True,True
+Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),Green Peas,Green Peas,Local,2026-12-26,9000.0,9500.0,9250.0,500.0,5.41,9250.0,0.0,61,5500.0,6750.0,1250.0,3625.0,8625.0,True,True
+Tamil Nadu,Pudukkottai,Karambakkudi(Uzhavar Sandhai ),Brinjal,Other,Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,95,2050.0,3325.0,1275.0,137.5,5237.5,True,True
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,Banana - Green,Banana - Green,Local,2026-12-26,6500.0,7000.0,6750.0,500.0,7.41,6750.0,0.0,167,2750.0,3950.0,1200.0,950.0,5750.0,True,True
+Andhra Pradesh,Bapatla,Kuchinapudi Apmc,Paddy(Common),Paddy,Local,2026-12-26,2800.0,3000.0,2900.0,200.0,6.9,2900.0,0.0,20,2400.0,2478.25,78.25,2282.625,2595.625,True,True
+Keralam,Ernakulam,Thrippunithura Market,Brinjal,Brinjal,Medium,2026-12-26,6000.0,7000.0,6200.0,1000.0,16.13,6500.0,-300.0,15,1150.0,2225.0,1075.0,-462.5,3837.5,True,True
+Keralam,Ernakulam,Thrippunithura Market,Capsicum,Capsicum,Medium,2026-12-26,9000.0,12000.0,10000.0,3000.0,30.0,10500.0,-500.0,12,2200.0,3812.5,1612.5,-218.75,6231.25,True,True
+Keralam,Kollam,Anchal Market,Potato,Potato,Local,2026-12-26,4100.0,4100.0,4100.0,0.0,0.0,4100.0,0.0,17,850.0,1200.0,350.0,325.0,1725.0,True,True
+Keralam,Thiruvananthapuram,Neyyatinkara Market,Tomato,Tomato,Faq,2026-12-26,5400.0,6000.0,5600.0,600.0,10.71,5700.0,-100.0,38,1800.0,2575.0,775.0,637.5,3737.5,True,True
+Keralam,Thiruvananthapuram,Vamanapuram Market,Potato,Other,Faq,2026-12-26,4000.0,4500.0,4000.0,500.0,12.5,4250.0,-250.0,32,700.0,1350.0,650.0,-275.0,2325.0,True,True
+Keralam,Ernakulam,Perumbavoor Market,Cabbage,Cabbage,Medium,2026-12-26,3000.0,4000.0,3500.0,1000.0,28.57,3500.0,0.0,18,900.0,1800.0,900.0,-450.0,3150.0,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Cucumbar(Kheera),Cucumbar,Local,2026-12-26,600.0,1200.0,900.0,600.0,66.67,900.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,Knool Khol,Knool Khol,Local,2026-12-26,1200.0,1800.0,1500.0,600.0,40.0,1500.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Telangana,Ranga Reddy,Shankarapally Apmc,Potato,Potato,Local,2026-12-26,1800.0,2000.0,1900.0,200.0,10.53,1900.0,0.0,17,850.0,1200.0,350.0,325.0,1725.0,True,True
+Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),Bhindi(Ladies Finger),Bhindi,Local,2026-12-26,5500.0,6000.0,5750.0,500.0,8.7,5750.0,0.0,188,2750.0,3762.5,1012.5,1231.25,5281.25,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Pumpkin,Pumpkin,Local,2026-12-26,400.0,1000.0,600.0,600.0,100.0,700.0,-100.0,168,1800.0,2500.0,700.0,750.0,3550.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Bitter Gourd,Bitter Gourd,Local,2026-12-26,1000.0,2500.0,1600.0,1500.0,93.75,1750.0,-150.0,114,4250.0,5500.0,1250.0,2375.0,7375.0,True,True
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Rose(Local),Rose (Local),Local,2026-12-26,24000.0,24000.0,24000.0,0.0,0.0,24000.0,0.0,31,11000.0,15000.0,4000.0,5000.0,21000.0,True,True
+Tamil Nadu,Tirunelveli,Ngo Colony(Uzhavar Sandhai ),Cluster Beans,Cluster Beans,Local,2026-12-26,1500.0,2200.0,1850.0,700.0,37.84,1850.0,0.0,161,3250.0,4000.0,750.0,2125.0,5125.0,True,True
+Tamil Nadu,Tirunelveli,Palayamkottai(Uzhavar Sandhai ),Banana,Red Banana,Local,2026-12-26,10000.0,11000.0,10500.0,1000.0,9.52,10500.0,0.0,42,7500.0,8500.0,1000.0,6000.0,10000.0,True,True
+Tamil Nadu,Kannyiakumari,Myladi(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,8500.0,9000.0,8750.0,500.0,5.71,8750.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Maharashtra,Dharashiv,Apmc Tuljapur,Wheat,Other,Faq,2026-12-26,2700.0,3800.0,3500.0,1100.0,31.43,3250.0,250.0,27,2758.5,3021.0,262.5,2364.75,3414.75,True,True
+Madhya Pradesh,Rajgarh,Pachaur Apmc,Wheat,Mill Quality,Faq,2026-12-26,2700.0,2750.0,2750.0,50.0,1.82,2725.0,25.0,12,2518.75,2610.0,91.25,2381.875,2746.875,True,True
+Madhya Pradesh,Seoni,Ghansour Apmc,Maize,Yellow,Faq,2026-12-26,2030.0,2100.0,2100.0,70.0,3.33,2065.0,35.0,10,2586.25,2741.25,155.0,2353.75,2973.75,True,True
+Gujarat,Sabarkantha,Bhiloda Apmc,Red Gram/Arhar/Tur(Whole),Other,Faq,2026-12-26,7500.0,7750.0,7625.0,250.0,3.28,7625.0,0.0,29,8800.0,9450.0,650.0,7825.0,10425.0,True,True
+Gujarat,Rajkot,Gondal(Veg.Market Gondal) Apmc,Pomegranate,Pomogranate,Local,2026-12-26,1500.0,5000.0,3250.0,3500.0,107.69,3250.0,0.0,33,14500.0,17500.0,3000.0,10000.0,22000.0,True,True
+Maharashtra,Pune,Apmc Pune,Bengal Gram(Gram)(Whole),Other,Faq,2026-12-26,8500.0,9500.0,9000.0,1000.0,11.11,9000.0,0.0,16,6836.5,7325.25,488.75,6103.375,8058.375,True,True
+Maharashtra,Nagpur,Apmc Kalmeshwar,Tomato,Other,Local,2026-12-26,430.0,800.0,650.0,370.0,56.92,615.0,35.0,59,1490.0,2000.0,510.0,725.0,2765.0,True,True
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Bitter Gourd,Bitter Gourd,Local,2026-12-26,2000.0,2400.0,2200.0,400.0,18.18,2200.0,0.0,114,4250.0,5500.0,1250.0,2375.0,7375.0,True,True
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-26,2000.0,2600.0,2300.0,600.0,26.09,2300.0,0.0,157,4000.0,5000.0,1000.0,2500.0,6500.0,True,True
+Maharashtra,Solapur,Apmc Mangal Wedha,Brinjal,Other,Local,2026-12-26,1000.0,9000.0,5300.0,8000.0,150.94,5000.0,300.0,95,2050.0,3325.0,1275.0,137.5,5237.5,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Bhindi(Ladies Finger),Bhindi,Local,2026-12-26,5400.0,6000.0,5700.0,600.0,10.53,5700.0,0.0,188,2750.0,3762.5,1012.5,1231.25,5281.25,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Cucumbar(Kheera),Cucumbar,Local,2026-12-26,9500.0,9500.0,9500.0,0.0,0.0,9500.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-26,6000.0,7000.0,6500.0,1000.0,15.38,6500.0,0.0,107,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),Beans,Beans (Whole),Local,2026-12-26,8000.0,8000.0,8000.0,0.0,0.0,8000.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,6000.0,8000.0,7000.0,2000.0,28.57,7000.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Tiruvarur,Tiruvarur(Uzhavar Sandhai ),Banana,Poovan,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,12,4475.0,4812.5,337.5,3968.75,5318.75,True,True
+Uttar Pradesh,Saharanpur,Chhutmalpur Apmc,Raddish,Raddish,Local,2026-12-26,500.0,650.0,550.0,150.0,27.27,575.0,-25.0,175,2200.0,3250.0,1050.0,625.0,4825.0,True,True
+Uttar Pradesh,Saharanpur,Chhutmalpur Apmc,Lemon,Lemon,Local,2026-12-26,2150.0,2650.0,2250.0,500.0,22.22,2400.0,-150.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Coconut,Coconut,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,169,5000.0,6000.0,1000.0,3500.0,7500.0,True,True
+Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),Brinjal,Other,Local,2026-12-26,7000.0,8000.0,7500.0,1000.0,13.33,7500.0,0.0,95,2050.0,3325.0,1275.0,137.5,5237.5,True,True
+Madhya Pradesh,Badwani,Sendhwa(F&V) Apmc,Bhindi(Ladies Finger),Bhindi,Local,2026-12-26,900.0,1200.0,1000.0,300.0,30.0,1050.0,-50.0,188,2750.0,3762.5,1012.5,1231.25,5281.25,True,True
+Uttar Pradesh,Mahoba,Mahoba Apmc,Groundnut,Other,Faq,2026-12-26,8500.0,8610.0,8577.25,110.0,1.28,8555.0,22.25,16,6800.0,7480.0,680.0,5780.0,8500.0,True,True
+Haryana,Hissar,Barwala(Hisar) Apmc,Onion Green,Onion Green,Local,2026-12-26,1500.0,2000.0,1800.0,500.0,27.78,1750.0,50.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Haryana,Hissar,Barwala(Hisar) Apmc,Chikoos(Sapota),Sapota,Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,68,3750.0,5000.0,1250.0,1875.0,6875.0,True,True
+Tripura,South Tripura,Barpathari Apmc,Cauliflower,Cauliflower,Local,2026-12-26,4900.0,5100.0,5000.0,200.0,4.0,5000.0,0.0,32,1075.0,2050.0,975.0,-387.5,3512.5,True,True
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Coconut,Coconut,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,169,5000.0,6000.0,1000.0,3500.0,7500.0,True,True
+Tamil Nadu,Ramanathapuram,Kamuthi(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,114,1750.0,2250.0,500.0,1000.0,3000.0,True,True
+Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),Ginger(Green),Green Ginger,Local,2026-12-26,12000.0,13000.0,12500.0,1000.0,8.0,12500.0,0.0,136,6500.0,8500.0,2000.0,3500.0,11500.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Brinjal,Round,Local,2026-12-26,6500.0,7000.0,6750.0,500.0,7.41,6750.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Ginger(Green),Green Ginger,Local,2026-12-26,12500.0,13000.0,12750.0,500.0,3.92,12750.0,0.0,136,6500.0,8500.0,2000.0,3500.0,11500.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,6000.0,6500.0,6250.0,500.0,8.0,6250.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Tiruvarur,Mannargudi I(Uzhavar Sandhai ),Onion,Bellary,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,159,3750.0,4500.0,750.0,2625.0,5625.0,True,True
+Tamil Nadu,Tiruvarur,Mannargudi Ii(Uzhavar Sandhai ),Onion,Bellary,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,159,3750.0,4500.0,750.0,2625.0,5625.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Rose(Local),Rose (Local),Local,2026-12-26,25000.0,25000.0,25000.0,0.0,0.0,25000.0,0.0,31,11000.0,15000.0,4000.0,5000.0,21000.0,True,True
+Rajasthan,Sirohi,Abu Road Apmc,Tomato,Other,Local,2026-12-26,475.0,525.0,500.0,50.0,10.0,500.0,0.0,59,1490.0,2000.0,510.0,725.0,2765.0,True,True
+Andaman And Nicobar,North And Middle Andaman,Diglipur Vegetable Market (Subhashgram),Lemon,Other,Faq,2026-12-26,2.0,5.0,3.0,3.0,100.0,3.5,-0.5,13,4000.0,5500.0,1500.0,1750.0,7750.0,True,True
+Haryana,Jind,Narwana Apmc,Chikoos(Sapota),Sapota,Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,68,3750.0,5000.0,1250.0,1875.0,6875.0,True,True
+Punjab,Ludhiana,Doraha Apmc,Capsicum,Capsicum,Local,2026-12-26,2000.0,3000.0,2500.0,1000.0,40.0,2500.0,0.0,76,6000.0,7312.5,1312.5,4031.25,9281.25,True,True
+Odisha,Boudh,Boudh Apmc,Cucumbar(Kheera),Other,Local,2026-12-26,4500.0,5500.0,5000.0,1000.0,20.0,5000.0,0.0,18,2000.0,2875.0,875.0,687.5,4187.5,True,True
+Punjab,Amritsar,Majitha Apmc,Raddish,Raddish,Local,2026-12-26,500.0,500.0,500.0,0.0,0.0,500.0,0.0,175,2200.0,3250.0,1050.0,625.0,4825.0,True,True
+Telangana,Siddipet,Vantamamidi Apmc,Cucumbar(Kheera),Cucumbar,Local,2026-12-26,800.0,1200.0,1000.0,400.0,40.0,1000.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Odisha,Cuttack,Athagarh Apmc,Tomato,Tomato,Local,2026-12-26,3000.0,4000.0,3500.0,1000.0,28.57,3500.0,0.0,22,1000.0,1975.0,975.0,-462.5,3437.5,True,True
+Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),Beans,Beans (Whole),Local,2026-12-26,8000.0,9000.0,8500.0,1000.0,11.76,8500.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-26,6500.0,7000.0,6750.0,500.0,7.41,6750.0,0.0,154,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Madhya Pradesh,Indore,Indore Apmc,Soyabean,Yellow,Faq,2026-12-26,5500.0,5500.0,5500.0,0.0,0.0,5500.0,0.0,22,7201.5,7345.0,143.5,6986.25,7560.25,True,True
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,Brinjal,Round,Local,2026-12-26,9000.0,9700.0,9350.0,700.0,7.49,9350.0,0.0,108,2750.0,4000.0,1250.0,875.0,5875.0,True,True
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,Chow Chow,Chow Chow,Local,2026-12-26,4000.0,4500.0,4250.0,500.0,11.76,4250.0,0.0,126,2400.0,3100.0,700.0,1350.0,4150.0,True,True
+Odisha,Bolangir,Bolangir Apmc,Potato,Other,Medium,2026-12-26,1600.0,2000.0,1800.0,400.0,22.22,1800.0,0.0,14,950.0,1275.0,325.0,462.5,1762.5,True,True
+Punjab,Tarntaran,Patti Apmc,Cucumbar(Kheera),Cucumbar,Local,2026-12-26,0.01,0.01,0.01,0.0,0.0,0.01,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Punjab,Tarntaran,Patti Apmc,Raddish,Raddish,Local,2026-12-26,1.0,1.0,1.0,0.0,0.0,1.0,0.0,175,2200.0,3250.0,1050.0,625.0,4825.0,True,True
+Punjab,Tarntaran,Patti Apmc,Tomato,Other,Local,2026-12-26,0.01,0.01,0.01,0.0,0.0,0.01,0.0,59,1490.0,2000.0,510.0,725.0,2765.0,True,True
+Keralam,Kozhikode(Calicut),Perambra Market,Potato,Other,Faq,2026-12-26,2300.0,2500.0,2400.0,200.0,8.33,2400.0,0.0,32,700.0,1350.0,650.0,-275.0,2325.0,True,True
+Keralam,Ernakulam,Thrippunithura Market,Cabbage,Cabbage,Medium,2026-12-26,5000.0,6000.0,5200.0,1000.0,19.23,5500.0,-300.0,18,900.0,1800.0,900.0,-450.0,3150.0,True,True
+Keralam,Ernakulam,Thrippunithura Market,Cauliflower,Cauliflower,Medium,2026-12-26,6000.0,7000.0,6200.0,1000.0,16.13,6500.0,-300.0,21,1200.0,2400.0,1200.0,-600.0,4200.0,True,True
+Andhra Pradesh,Eluru,Kalidindi Apmc,Paddy(Common),Mtu-1001,Local,2026-12-26,2460.0,2460.0,2460.0,0.0,0.0,2460.0,0.0,10,2441.0,2445.0,4.0,2435.0,2451.0,True,True
+Haryana,Kurukshetra,Ladwa Apmc,Tomato,Other,Medium,2026-12-26,4000.0,5000.0,4500.0,1000.0,22.22,4500.0,0.0,14,1387.5,1975.0,587.5,506.25,2856.25,True,True
+Rajasthan,Jalore,Jalore Apmc,Onion Green,Onion Green,Local,2026-12-26,1500.0,2000.0,1800.0,500.0,27.78,1750.0,50.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Keralam,Kottayam,Kottayam Market,Black Gram(Urd Beans)(Whole),Black Gram (Whole),Faq,2026-12-26,11400.0,13600.0,12500.0,2200.0,17.6,12500.0,0.0,10,8612.5,9560.25,947.75,7190.875,10981.875,True,True
+Keralam,Alappuzha,Harippad Market,Cabbage,Cabbage,Faq,2026-12-26,4500.0,5000.0,4500.0,500.0,11.11,4750.0,-250.0,37,800.0,2200.0,1400.0,-1300.0,4300.0,True,True
+Keralam,Ernakulam,Perumbavoor Market,Carrot,Carrot,Medium,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,16,1375.0,2512.5,1137.5,-331.25,4218.75,True,True
+Keralam,Palakad,Pattambi Market,Green Chilli,Green Chilly,Faq,2026-12-26,9000.0,10000.0,9500.0,1000.0,10.53,9500.0,0.0,43,2875.0,5350.0,2475.0,-837.5,9062.5,True,True
+Keralam,Palakad,Pattambi Market,Onion,Onion,Faq,2026-12-26,11000.0,12000.0,11500.0,1000.0,8.7,11500.0,0.0,36,1878.5,3450.0,1571.5,-478.75,5807.25,True,True
+Tamil Nadu,Thiruppur,Tiruppur (South) (Uzhavar Sandhai ),Banana,Red Banana,Local,2026-12-26,5000.0,6000.0,5500.0,1000.0,18.18,5500.0,0.0,42,7500.0,8500.0,1000.0,6000.0,10000.0,True,True
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Yam(Ratalu),Yam (Ratalu),Local,2026-12-26,9200.0,9600.0,9400.0,400.0,4.26,9400.0,0.0,86,4425.0,6250.0,1825.0,1687.5,8987.5,True,True
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Tamarind Fruit,Tamarind Fruit,Local,2026-12-26,10500.0,11000.0,10750.0,500.0,4.65,10750.0,0.0,21,13500.0,15000.0,1500.0,11250.0,17250.0,True,True
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Pumpkin,Pumpkin,Local,2026-12-26,3500.0,4000.0,3750.0,500.0,13.33,3750.0,0.0,168,1800.0,2500.0,700.0,750.0,3550.0,True,True
+Tamil Nadu,Kallakurichi,Sankarapuram(Uzhavar Sandhai ),Lemon,Lemon,Local,2026-12-26,20000.0,20000.0,20000.0,0.0,0.0,20000.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Tamil Nadu,Krishnagiri,Avallapalli(Uzhavar Sandhai ),Beetroot,Beetroot,Local,2026-12-26,1500.0,2000.0,1750.0,500.0,28.57,1750.0,0.0,138,3650.0,4800.0,1150.0,1925.0,6525.0,True,True
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-26,7000.0,8000.0,7500.0,1000.0,13.33,7500.0,0.0,168,2150.0,3500.0,1350.0,125.0,5525.0,True,True
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,1000.0,1500.0,1250.0,500.0,40.0,1250.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Coriander(Leaves),I Sort,Local,2026-12-26,7200.0,8000.0,7600.0,800.0,10.53,7600.0,0.0,153,3650.0,5000.0,1350.0,1625.0,7025.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) Apmc,Cabbage,Cabbage,Local,2026-12-26,300.0,1000.0,800.0,700.0,87.5,650.0,150.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Red Gram/Arhar/Tur(Whole),Arhar (Whole),Local,2026-12-26,7000.0,8000.0,7500.0,1000.0,13.33,7500.0,0.0,21,5350.0,6000.0,650.0,4375.0,6975.0,True,True
+Tamil Nadu,Thanjavur,Pattukottai(Uzhavar Sandhai ),Lemon,Lemon,Local,2026-12-26,17000.0,17000.0,17000.0,0.0,0.0,17000.0,0.0,158,9000.0,12000.0,3000.0,4500.0,16500.0,True,True
+Tamil Nadu,Thirupathur,Thirupathur Rm,Knool Khol,Knool Khol,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Madhya Pradesh,Ratlam,Sailana Apmc,Cotton,Without Ginned Cotton,Faq,2026-12-26,10000.0,10711.0,10533.0,711.0,6.75,10355.5,177.5,19,9200.0,9465.0,265.0,8802.5,9862.5,True,True
+Gujarat,Navsari,Navsari Apmc,Capsicum,Capsicum,Local,2026-12-26,3000.0,3500.0,3250.0,500.0,15.38,3250.0,0.0,76,6000.0,7312.5,1312.5,4031.25,9281.25,True,True
+Gujarat,Dahod,Dahod(Veg. Market) Apmc,Cabbage,Cabbage,Local,2026-12-26,400.0,1000.0,800.0,600.0,75.0,700.0,100.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Gujarat,Gandhinagar,Mansa(Manas Veg Yard) Apmc,Spinach,Other,Local,2026-12-26,3000.0,3000.0,3000.0,0.0,0.0,3000.0,0.0,13,600.0,1500.0,900.0,-750.0,2850.0,True,True
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,1600.0,2000.0,1800.0,400.0,22.22,1800.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Andhra Pradesh,Markapuram,Cumbum Apmc,Cotton,Other,Faq,2026-12-26,8000.0,8300.0,8200.0,300.0,3.66,8150.0,50.0,14,9450.0,9628.75,178.75,9181.875,9896.875,True,True
+Maharashtra,Pune,Apmc Pune,Bajra(Pearl Millet/Cumbu),Other,Faq,2026-12-26,4200.0,4800.0,4500.0,600.0,13.33,4500.0,0.0,10,2543.19,2770.625,227.43499999999995,2202.0375000000004,3111.7775,True,True
+Keralam,Thiruvananthapuram,Attingal Market,Cabbage,Other,Local,2026-12-26,3800.0,4500.0,4000.0,700.0,17.5,4150.0,-150.0,24,607.5,1550.0,942.5,-806.25,2963.75,True,True
+Keralam,Thirssur,Chavakkad Market,Pumpkin,Pumpkin,Faq,2026-12-26,3000.0,4000.0,4000.0,1000.0,25.0,3500.0,500.0,20,1187.5,2025.0,837.5,-68.75,3281.25,True,True
+Maharashtra,Raigad,Apmc Panvel,Carrot,Other,Local,2026-12-26,4000.0,5000.0,4500.0,1000.0,22.22,4500.0,0.0,24,1475.0,2500.0,1025.0,-62.5,4037.5,True,True
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Pumpkin,Pumpkin,Local,2026-12-26,4100.0,4100.0,4100.0,0.0,0.0,4100.0,0.0,168,1800.0,2500.0,700.0,750.0,3550.0,True,True
+Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),Bitter Gourd,Other,Local,2026-12-26,12000.0,12000.0,12000.0,0.0,0.0,12000.0,0.0,76,4187.5,5312.5,1125.0,2500.0,7000.0,True,True
+Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-26,7000.0,7000.0,7000.0,0.0,0.0,7000.0,0.0,154,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Green Peas,Green Peas,Local,2026-12-26,10000.0,11000.0,10500.0,1000.0,9.52,10500.0,0.0,61,5500.0,6750.0,1250.0,3625.0,8625.0,True,True
+Uttar Pradesh,Barabanki,Barabanki Apmc,Groundnut,Other,Faq,2026-12-26,13000.0,13000.0,13000.0,0.0,0.0,13000.0,0.0,16,6800.0,7480.0,680.0,5780.0,8500.0,True,True
+Uttar Pradesh,Saharanpur,Chhutmalpur Apmc,Cabbage,Cabbage,Local,2026-12-26,900.0,1200.0,1000.0,300.0,30.0,1050.0,-50.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Knool Khol,Knool Khol,Local,2026-12-26,1500.0,2000.0,1750.0,500.0,28.57,1750.0,0.0,82,3425.0,4400.0,975.0,1962.5,5862.5,True,True
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Coconut,Coconut,Local,2026-12-26,2500.0,3000.0,2750.0,500.0,18.18,2750.0,0.0,169,5000.0,6000.0,1000.0,3500.0,7500.0,True,True
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Cucumbar(Kheera),Cucumbar,Local,2026-12-26,6000.0,6500.0,6250.0,500.0,8.0,6250.0,0.0,100,3000.0,4250.0,1250.0,1125.0,6125.0,True,True
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Green Avare(W),Green Avare (W),Local,2026-12-26,10000.0,10000.0,10000.0,0.0,0.0,10000.0,0.0,106,4425.0,6500.0,2075.0,1312.5,9612.5,True,True
+Andhra Pradesh,Markapuram,Giddalur Apmc,Bengal Gram(Gram)(Whole),Other,Faq,2026-12-26,6000.0,6100.0,6050.0,100.0,1.65,6050.0,0.0,16,6836.5,7325.25,488.75,6103.375,8058.375,True,True
+Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),Rose(Local),Rose (Local),Local,2026-12-26,20000.0,26000.0,23000.0,6000.0,26.09,23000.0,0.0,31,11000.0,15000.0,4000.0,5000.0,21000.0,True,True
+West Bengal,Darjeeling,Darjeeling Apmc,Raddish,Raddish,Faq,2026-12-26,1800.0,2000.0,1900.0,200.0,10.53,1900.0,0.0,18,857.5,1150.0,292.5,418.75,1588.75,True,True
+Uttar Pradesh,Bulandshahar,Gulavati Apmc,Lemon,Other,Faq,2026-12-26,9100.0,9300.0,9200.0,200.0,2.17,9200.0,0.0,13,4000.0,5500.0,1500.0,1750.0,7750.0,True,True
+Haryana,Hissar,Barwala(Hisar) Apmc,Cabbage,Cabbage,Local,2026-12-26,1000.0,1200.0,1100.0,200.0,18.18,1100.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Madhya Pradesh,Jhabua,Thandla Apmc,Cotton,Without Ginned Cotton,Faq,2026-12-26,10000.0,11901.0,10800.0,1901.0,17.6,10950.5,-150.5,19,9200.0,9465.0,265.0,8802.5,9862.5,True,True
+Gujarat,Gir Somnath,Talalagir Apmc,Bhindi(Ladies Finger),Bhindi,Faq,2026-12-26,130.0,400.0,250.0,270.0,108.0,265.0,-15.0,35,3150.0,4625.0,1475.0,937.5,6837.5,True,True
+Keralam,Palakad,Koduvayoor Market,Potato,Potato,Medium,2026-12-26,4200.0,4600.0,4400.0,400.0,9.09,4400.0,0.0,15,925.0,2125.0,1200.0,-875.0,3925.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Coriander(Leaves),I Sort,Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,153,3650.0,5000.0,1350.0,1625.0,7025.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Cabbage,Cabbage,Local,2026-12-26,4200.0,4500.0,4350.0,300.0,6.9,4350.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-26,5000.0,5500.0,5250.0,500.0,9.52,5250.0,0.0,161,2800.0,3750.0,950.0,1375.0,5175.0,True,True
+Tamil Nadu,Tiruvarur,Mannargudi Ii(Uzhavar Sandhai ),Banana - Green,Banana - Green,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,167,2750.0,3950.0,1200.0,950.0,5750.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Cluster Beans,Cluster Beans,Local,2026-12-26,6000.0,6000.0,6000.0,0.0,0.0,6000.0,0.0,161,3250.0,4000.0,750.0,2125.0,5125.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Bottle Gourd,Bottle Gourd,Local,2026-12-26,5000.0,5000.0,5000.0,0.0,0.0,5000.0,0.0,182,1750.0,2750.0,1000.0,250.0,4250.0,True,True
+Himachal Pradesh,Kangra,Pmy Kangra,Bhindi(Ladies Finger),Bhindi,Faq,2026-12-26,7000.0,7500.0,7200.0,500.0,6.94,7250.0,-50.0,35,3150.0,4625.0,1475.0,937.5,6837.5,True,True
+Uttarakhand,Haridwar,Haridwar Union Apmc,Raddish,Raddish,Faq,2026-12-26,300.0,500.0,400.0,200.0,50.0,400.0,0.0,18,857.5,1150.0,292.5,418.75,1588.75,True,True
+Himachal Pradesh,Kangra,Smy Jaisinghpur,Raddish,Raddish,Faq,2026-12-26,1600.0,1700.0,1650.0,100.0,6.06,1650.0,0.0,18,857.5,1150.0,292.5,418.75,1588.75,True,True
+Telangana,Siddipet,Vantamamidi Apmc,Cabbage,Cabbage,Local,2026-12-26,500.0,700.0,600.0,200.0,33.33,600.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True
+Telangana,Siddipet,Vantamamidi Apmc,Onion Green,Onion Green,Local,2026-12-26,800.0,1200.0,1000.0,400.0,40.0,1000.0,0.0,155,7500.0,9875.0,2375.0,3937.5,13437.5,True,True
+Tamil Nadu,Coimbatore,Rspuram(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-26,5500.0,6100.0,5800.0,600.0,10.34,5800.0,0.0,168,2150.0,3500.0,1350.0,125.0,5525.0,True,True
+Himachal Pradesh,Una,Pmy Una,Turnip,Turnip,Local,2026-12-26,1000.0,1200.0,1100.0,200.0,18.18,1100.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Yam(Ratalu),Yam (Ratalu),Local,2026-12-26,9000.0,10000.0,9500.0,1000.0,10.53,9500.0,0.0,86,4425.0,6250.0,1825.0,1687.5,8987.5,True,True
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Turnip,Turnip,Local,2026-12-26,5500.0,6000.0,5750.0,500.0,8.7,5750.0,0.0,21,2900.0,3800.0,900.0,1550.0,5150.0,True,True
+Assam,Kamrup,Pamohi(Garchuk) Apmc,Cucumbar(Kheera),Other,Faq,2026-12-26,4500.0,5500.0,5000.0,1000.0,20.0,5000.0,0.0,14,2350.0,3362.5,1012.5,831.25,4881.25,True,True
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,Beans,Beans (Whole),Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,134,4262.5,5500.0,1237.5,2406.25,7356.25,True,True
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,Mint(Pudina),Mint(Pudina),Local,2026-12-26,7500.0,8000.0,7750.0,500.0,6.45,7750.0,0.0,154,3750.0,4750.0,1000.0,2250.0,6250.0,True,True
+Telangana,Medchal Malkajgiri,"Kukatpally,Rbz",Cabbage,Cabbage,Local,2026-12-26,1100.0,1100.0,1100.0,0.0,0.0,1100.0,0.0,157,2250.0,3000.0,750.0,1125.0,4125.0,True,True

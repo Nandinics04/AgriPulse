@@ -1,0 +1,2 @@
+test,state_1,state_2,sample_size_1,sample_size_2,mean_price_1,mean_price_2,mean_difference,test_statistic,p_value,cohens_d,conclusion
+Welch's Independent T-Test,Tamil Nadu,Maharashtra,68,12,2909.5588235294117,2716.25,193.3088235294117,0.4232092055641396,0.6788936930741144,0.1608808822521701,Equal mean prices not rejected

@@ -1,0 +1,190 @@
+state,district,market,total_records,average_price,median_price,minimum_price,maximum_price,average_spread
+Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),1,9500.0,9500.0,9000.0,10000.0,1000.0
+Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),1,9250.0,9250.0,9000.0,9500.0,500.0
+Tamil Nadu,Kannyiakumari,Vadaseri Rm,1,9250.0,9250.0,9000.0,9500.0,500.0
+Tamil Nadu,Kannyiakumari,Myladi(Uzhavar Sandhai ),1,8750.0,8750.0,8500.0,9000.0,500.0
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),1,8500.0,8500.0,8000.0,9000.0,1000.0
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),1,8500.0,8500.0,8000.0,9000.0,1000.0
+Tamil Nadu,Thiruppur,Tiruppur (North) (Uzhavar Sandhai ),1,8500.0,8500.0,8000.0,9000.0,1000.0
+Tamil Nadu,Virudhunagar,Rajapalayam(Uzhavar Sandhai ),1,8500.0,8500.0,8000.0,9000.0,1000.0
+Tripura,Dhalai,Chowmanu Apmc,1,8500.0,8500.0,8000.0,9000.0,1000.0
+Tamil Nadu,Virudhunagar,Thalavaipuram(Uzhavar Sandhai ),1,8250.0,8250.0,7500.0,9000.0,1500.0
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),1,8000.0,8000.0,8000.0,8000.0,0.0
+Odisha,Mayurbhanja,Narasinghpur Apmc,1,8000.0,8000.0,7000.0,9000.0,2000.0
+Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),1,8000.0,8000.0,8000.0,8000.0,0.0
+Tamil Nadu,Virudhunagar,Sathur(Uzhavar Sandhai ),1,7750.0,7750.0,7500.0,8000.0,500.0
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),1,7750.0,7750.0,7500.0,8000.0,500.0
+Tamil Nadu,Virudhunagar,Kariyapatti(Uzhavar Sandhai ),1,7750.0,7750.0,7500.0,8000.0,500.0
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),1,7750.0,7750.0,7500.0,8000.0,500.0
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),1,7600.0,7600.0,7200.0,8000.0,800.0
+Tamil Nadu,Karur,Vengamedu(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Karur,Velayuthampalayam(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Namakkal,Tiruchengode Rm,1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Thiruppur,Udumalpettai Rm,1,7500.0,7500.0,6500.0,8500.0,2000.0
+Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Thiruppur,Palladam(Uzhavar Sandhai ),1,7500.0,7500.0,7000.0,8000.0,1000.0
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),1,7500.0,7500.0,7500.0,7500.0,0.0
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),1,7400.0,7400.0,7000.0,7800.0,800.0
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),1,7400.0,7400.0,7400.0,7400.0,0.0
+Tamil Nadu,Thoothukudi,Kovilpatti(Uzhavar Sandhai ),1,7250.0,7250.0,7000.0,7500.0,500.0
+Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),1,7250.0,7250.0,6500.0,8000.0,1500.0
+Tamil Nadu,Thiruppur,Kangayam(Uzhavar Sandhai ),1,7000.0,7000.0,6500.0,7500.0,1000.0
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),1,7000.0,7000.0,6000.0,8000.0,2000.0
+Tamil Nadu,Erode,Gobichettipalayam(Uzhavar Sandhai ),1,6900.0,6900.0,6800.0,7000.0,200.0
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),1,6800.0,6800.0,6600.0,7000.0,400.0
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),1,6800.0,6800.0,6600.0,7000.0,400.0
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),1,6800.0,6800.0,6600.0,7000.0,400.0
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,Theni,Periyakulam(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,Theni,Andipatti(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,The Nilgiris,Coonoor(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,The Nilgiris,Gudalur(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),1,6750.0,6750.0,6500.0,7000.0,500.0
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),1,6700.0,6700.0,6400.0,7000.0,600.0
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),1,6650.0,6650.0,6500.0,6800.0,300.0
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),1,6600.0,6600.0,6000.0,7200.0,1200.0
+Tamil Nadu,Thiruvannamalai,Vandavasi(Uzhavar Sandhai ),1,6600.0,6600.0,6000.0,7200.0,1200.0
+Tamil Nadu,Thiruvannamalai,Cheyyar(Uzhavar Sandhai ),1,6600.0,6600.0,6000.0,7200.0,1200.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Thiruppur,Dharapuram(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),1,6500.0,6500.0,6000.0,7000.0,1000.0
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Coimbatore,Rspuram(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Erode,Sathiyamagalam(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Sivagangai,Karaikudi(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Ramanathapuram,Kamuthi(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Sivagangai,Tirupatthur(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Madurai,Palanganatham(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Tamil Nadu,Madurai,Usilampatti(Uzhavar Sandhai ),1,6250.0,6250.0,6000.0,6500.0,500.0
+Bihar,Kaithar,Barari Apmc,1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),1,6000.0,6000.0,5500.0,6500.0,1000.0
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Kallakurichi,Sankarapuram(Uzhavar Sandhai ),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Thirupathur,Thirupathur Rm,1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Thiruppur,Tiruppur (South) (Uzhavar Sandhai ),1,6000.0,6000.0,5000.0,7000.0,2000.0
+Tamil Nadu,Villupuram,Gingee(Uzhavar Sandhai ),1,6000.0,6000.0,6000.0,6000.0,0.0
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),1,6000.0,6000.0,5500.0,6500.0,1000.0
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),1,5800.0,5800.0,5600.0,6000.0,400.0
+Tamil Nadu,Krishnagiri,Avallapalli(Uzhavar Sandhai ),1,5750.0,5750.0,5500.0,6000.0,500.0
+Tamil Nadu,Chengalpet,Pallavaram(Uzhavar Sandhai ),1,5750.0,5750.0,5500.0,6000.0,500.0
+Tamil Nadu,Mayiladuthurai,Mayiladuthurai(Uzhavar Sandhai ),1,5750.0,5750.0,5500.0,6000.0,500.0
+Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),1,5750.0,5750.0,5500.0,6000.0,500.0
+Tamil Nadu,Krishnagiri,Denkanikottai(Uzhavar Sandhai ),1,5750.0,5750.0,5500.0,6000.0,500.0
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),1,5750.0,5750.0,5000.0,6500.0,1500.0
+Tamil Nadu,Tiruvarur,Tiruvarur(Uzhavar Sandhai ),1,5600.0,5600.0,5600.0,5600.0,0.0
+Tamil Nadu,Tiruvarur,Muthupettai(Uzhavar Sandhai ),1,5600.0,5600.0,5600.0,5600.0,0.0
+Tamil Nadu,Tirunelveli,Ngo Colony(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Cuddalore,Viruthachalam(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Chengalpet,Guduvancheri(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Chengalpet,Medavakkam(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Chengalpet,Jameenrayapettai(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Telangana,Ranga Reddy,Shankarapally Apmc,1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Tirunelveli,Palayamkottai(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Pudukkottai,Karambakkudi(Uzhavar Sandhai ),1,5500.0,5500.0,5000.0,6000.0,1000.0
+Tamil Nadu,Thanjavur,Pattukottai(Uzhavar Sandhai ),1,5400.0,5400.0,5400.0,5400.0,0.0
+Tamil Nadu,Tiruvarur,Needamangalam(Uzhavar Sandhai ),1,5400.0,5400.0,5400.0,5400.0,0.0
+Tamil Nadu,Sivagangai,Singampunari(Uzhavar Sandhai ),1,5400.0,5400.0,5200.0,5600.0,400.0
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),1,5400.0,5400.0,5000.0,5800.0,800.0
+Tamil Nadu,Tiruvarur,Mannargudi I(Uzhavar Sandhai ),1,5400.0,5400.0,5400.0,5400.0,0.0
+Tamil Nadu,Sivagangai,Sivagangai (Uzhavar Sandhai ),1,5400.0,5400.0,5200.0,5600.0,400.0
+Tamil Nadu,Tiruvarur,Mannargudi Ii(Uzhavar Sandhai ),1,5400.0,5400.0,5400.0,5400.0,0.0
+Tamil Nadu,Thanjavur,Peravurani(Uzhavar Sandhai),1,5400.0,5400.0,5400.0,5400.0,0.0
+Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),1,5250.0,5250.0,5000.0,5500.0,500.0
+Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),1,5250.0,5250.0,5000.0,5500.0,500.0
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),1,5250.0,5250.0,5000.0,5500.0,500.0
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),1,5200.0,5200.0,4400.0,6000.0,1600.0
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),1,5200.0,5200.0,5000.0,5400.0,400.0
+Tamil Nadu,Salem,Jalagandapuram(Uzhavar Sandhai ),1,5200.0,5200.0,5000.0,5400.0,400.0
+Tamil Nadu,Salem,Attayampatti(Uzhavar Sandhai ),1,5100.0,5100.0,5000.0,5200.0,200.0
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),1,5100.0,5100.0,5000.0,5200.0,200.0
+Tamil Nadu,Kallakurichi,Ulundurpet Rm,1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Chengalpet,Nanganallur(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Krishnagiri,Kaveripattinam(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),1,5000.0,5000.0,4800.0,5200.0,400.0
+Tamil Nadu,Nagapattinam,Vedaranyam(Uzhavar Sandhai),1,5000.0,5000.0,4000.0,6000.0,2000.0
+Tamil Nadu,Thiruvallur,Naravarikuppam(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Thiruvallur,Tiruthani(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Thiruvallur,Tiruvallur(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Tiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Tiruvarur,Valangaiman Rm,1,5000.0,5000.0,5000.0,5000.0,0.0
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),1,5000.0,5000.0,4000.0,6000.0,2000.0
+Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),1,4900.0,4900.0,4800.0,5000.0,200.0
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),1,4900.0,4900.0,4800.0,5000.0,200.0
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),1,4800.0,4800.0,4800.0,4800.0,0.0
+Tamil Nadu,Thanjavur,Tirukattupalli(Uzhavar Sandhai ),1,4800.0,4800.0,4800.0,4800.0,0.0
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),1,4800.0,4800.0,4600.0,5000.0,400.0
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),1,4800.0,4800.0,4600.0,5000.0,400.0
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Pudukkottai,Ponnamaravathi(Uzhavar Sandhai),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Salem,Mecheri(Uzhavar Sandhai),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Pudukkottai,Alangudi(Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),1,4750.0,4750.0,4500.0,5000.0,500.0
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),1,4650.0,4650.0,4500.0,4800.0,300.0
+Tamil Nadu,Thiruchirappalli,Kknagar(Uzhavar Sandhai ),1,4600.0,4600.0,4600.0,4600.0,0.0
+Tamil Nadu,Thiruchirappalli,Thiruverumbur(Uzhavar Sandhai ),1,4600.0,4600.0,4600.0,4600.0,0.0
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),1,4600.0,4600.0,4600.0,4600.0,0.0
+Tamil Nadu,Madurai,Anna Nagar(Uzhavar Sandhai ),1,4600.0,4600.0,4600.0,4600.0,0.0
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Villupuram,Tindivanam Rm,1,4500.0,4500.0,4500.0,4500.0,0.0
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Pudukkottai,Viralimalai(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Vellore,Vellore Rm,1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Thiruchirappalli,Manapparai(Uzhavar Sandhai ),1,4500.0,4500.0,4500.0,4500.0,0.0
+Tamil Nadu,Thiruchirappalli,Thuraiyur Rm,1,4500.0,4500.0,4500.0,4500.0,0.0
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),1,4500.0,4500.0,4000.0,5000.0,1000.0
+Tamil Nadu,Dharmapuri,A.Jattihalli(Uzhavar Sandhai ),1,4250.0,4250.0,4000.0,4500.0,500.0
+Tamil Nadu,Thiruchirappalli,Manachanallur(Uzhavar Sandhai ),1,4250.0,4250.0,4000.0,4500.0,500.0
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),1,4250.0,4250.0,4000.0,4500.0,500.0
+Madhya Pradesh,Dewas,Haatpipliya (F&V) Apmc,1,4100.0,4100.0,3200.0,5000.0,1800.0
+Karnataka,Chamarajanagar,Chamarajanagar Apmc,1,4100.0,4100.0,3500.0,4800.0,1300.0
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),1,3850.0,3850.0,3700.0,4000.0,300.0
+Gujarat,Navsari,Navsari Apmc,1,3750.0,3750.0,2500.0,5000.0,2500.0
+Telangana,Medchal Malkajgiri,"Kukatpally,Rbz",1,3500.0,3500.0,3500.0,3500.0,0.0
+Gujarat,Dahod,Dahod(Veg. Market) Apmc,1,3500.0,3500.0,2500.0,4000.0,1500.0
+Gujarat,Amreli,Damnagar Apmc,1,3500.0,3500.0,3500.0,3500.0,0.0
+Rajasthan,Jalore,Jalore Apmc,1,3200.0,3200.0,3000.0,3400.0,400.0
+Haryana,Yamuna Nagar,Sadhaura Apmc,1,3050.0,3050.0,3000.0,3100.0,100.0
+Gujarat,Rajkot,Gondal(Veg.Market Gondal) Apmc,1,3000.0,3000.0,1000.0,5000.0,4000.0
+Gujarat,Sabarkantha,Himatnagar(Veg.Market Himatnagar) Apmc,1,2700.0,2700.0,2500.0,3000.0,500.0
+Gujarat,Mehsana,Mehsana(Mehsana Veg) Apmc,1,2500.0,2500.0,1100.0,4000.0,2900.0
+Gujarat,Gandhinagar,"Kalol(Veg,Market,Kalol) Apmc",1,2500.0,2500.0,2250.0,3000.0,750.0
+Madhya Pradesh,Indore,Indore(F&V) Apmc,1,2500.0,2500.0,1500.0,3000.0,1500.0
+Uttarakhand,Udhamsinghnagar,Kicchha Apmc,1,2400.0,2400.0,2300.0,2500.0,200.0
+Assam,Darrang,Balugaon Apmc,1,2000.0,2000.0,1800.0,2200.0,400.0
+Telangana,Siddipet,Vantamamidi Apmc,1,2000.0,2000.0,2000.0,2000.0,0.0
+Assam,Darrang,Besimari Apmc,1,1900.0,1900.0,1700.0,2100.0,400.0
+Punjab,Jalandhar,Shahkot Apmc,1,1900.0,1900.0,1800.0,2000.0,200.0
