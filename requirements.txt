@@ -10,3 +10,5 @@ openpyxl
 xlsxwriter
 python-dotenv
 joblib
+openai
+python-dotenv
